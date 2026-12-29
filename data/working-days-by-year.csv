@@ -1,0 +1,67 @@
+year,country,region_code,region,calendar_days,working_days_mon_fri,working_days_mon_sat
+2026,GB,england-and-wales,England and Wales,365,253,305
+2027,GB,england-and-wales,England and Wales,365,253,305
+2026,GB,scotland,Scotland,365,251,303
+2027,GB,scotland,Scotland,365,252,304
+2026,GB,northern-ireland,Northern Ireland,365,251,303
+2027,GB,northern-ireland,Northern Ireland,365,251,303
+2026,IE,ie,Ireland,365,252,303
+2027,IE,ie,Ireland,365,253,304
+2026,DE,de,Germany (nationwide holidays only),365,254,304
+2027,DE,de,Germany (nationwide holidays only),365,256,306
+2026,DE,bw,Baden-Württemberg,365,252,302
+2027,DE,bw,Baden-Württemberg,365,253,303
+2026,DE,by,Bayern (without Mariä Himmelfahrt),365,252,302
+2027,DE,by,Bayern (without Mariä Himmelfahrt),365,253,303
+2026,DE,by15,Bayern (with Mariä Himmelfahrt),365,252,301
+2027,DE,by15,Bayern (with Mariä Himmelfahrt),365,253,303
+2026,DE,augsburg,Bayern: Augsburg,365,252,300
+2027,DE,augsburg,Bayern: Augsburg,365,253,303
+2026,DE,be,Berlin,365,254,304
+2027,DE,be,Berlin,365,255,305
+2026,DE,bb,Brandenburg,365,254,303
+2027,DE,bb,Brandenburg,365,256,306
+2026,DE,hb,Bremen,365,254,303
+2027,DE,hb,Bremen,365,256,306
+2026,DE,hh,Hamburg,365,254,303
+2027,DE,hh,Hamburg,365,256,306
+2026,DE,he,Hessen,365,253,303
+2027,DE,he,Hessen,365,255,305
+2026,DE,mv,Mecklenburg-Vorpommern,365,254,303
+2027,DE,mv,Mecklenburg-Vorpommern,365,255,305
+2026,DE,ni,Niedersachsen,365,254,303
+2027,DE,ni,Niedersachsen,365,256,306
+2026,DE,nw,Nordrhein-Westfalen,365,253,303
+2027,DE,nw,Nordrhein-Westfalen,365,254,304
+2026,DE,rp,Rheinland-Pfalz,365,253,303
+2027,DE,rp,Rheinland-Pfalz,365,254,304
+2026,DE,sl,Saarland,365,253,302
+2027,DE,sl,Saarland,365,254,304
+2026,DE,sn,Sachsen,365,253,302
+2027,DE,sn,Sachsen,365,255,305
+2026,DE,snc,Sachsen (municipalities with Fronleichnam),365,252,301
+2027,DE,snc,Sachsen (municipalities with Fronleichnam),365,254,304
+2026,DE,st,Sachsen-Anhalt,365,253,302
+2027,DE,st,Sachsen-Anhalt,365,255,305
+2026,DE,sh,Schleswig-Holstein,365,254,303
+2027,DE,sh,Schleswig-Holstein,365,256,306
+2026,DE,th,Thüringen,365,254,303
+2027,DE,th,Thüringen,365,255,305
+2026,DE,thc,Thüringen (municipalities with Fronleichnam),365,253,302
+2027,DE,thc,Thüringen (municipalities with Fronleichnam),365,254,304
+2026,FR,fr,France métropolitaine,365,252,303
+2027,FR,fr,France métropolitaine,365,254,303
+2026,FR,als,Alsace-Moselle (with Vendredi saint),365,251,301
+2027,FR,als,Alsace-Moselle (with Vendredi saint),365,253,302
+2026,FR,als0,Alsace-Moselle (without Vendredi saint),365,252,302
+2027,FR,als0,Alsace-Moselle (without Vendredi saint),365,254,303
+2026,FR,guadeloupe,Guadeloupe,365,251,302
+2027,FR,guadeloupe,Guadeloupe,365,253,302
+2026,FR,martinique,Martinique,365,251,302
+2027,FR,martinique,Martinique,365,254,302
+2026,FR,guyane,Guyane,365,251,302
+2027,FR,guyane,Guyane,365,253,302
+2026,FR,la-reunion,La Réunion,365,252,303
+2027,FR,la-reunion,La Réunion,365,253,302
+2026,FR,mayotte,Mayotte,365,251,302
+2027,FR,mayotte,Mayotte,365,253,302

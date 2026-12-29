@@ -1,0 +1,736 @@
+date,weekday,country,region_code,region,holiday
+2026-01-01,Thursday,GB,england-and-wales,England and Wales,New Year’s Day
+2026-04-03,Friday,GB,england-and-wales,England and Wales,Good Friday
+2026-04-06,Monday,GB,england-and-wales,England and Wales,Easter Monday
+2026-05-04,Monday,GB,england-and-wales,England and Wales,Early May bank holiday
+2026-05-25,Monday,GB,england-and-wales,England and Wales,Spring bank holiday
+2026-08-31,Monday,GB,england-and-wales,England and Wales,Summer bank holiday
+2026-12-25,Friday,GB,england-and-wales,England and Wales,Christmas Day
+2026-12-28,Monday,GB,england-and-wales,England and Wales,Boxing Day
+2027-01-01,Friday,GB,england-and-wales,England and Wales,New Year’s Day
+2027-03-26,Friday,GB,england-and-wales,England and Wales,Good Friday
+2027-03-29,Monday,GB,england-and-wales,England and Wales,Easter Monday
+2027-05-03,Monday,GB,england-and-wales,England and Wales,Early May bank holiday
+2027-05-31,Monday,GB,england-and-wales,England and Wales,Spring bank holiday
+2027-08-30,Monday,GB,england-and-wales,England and Wales,Summer bank holiday
+2027-12-27,Monday,GB,england-and-wales,England and Wales,Christmas Day
+2027-12-28,Tuesday,GB,england-and-wales,England and Wales,Boxing Day
+2026-01-01,Thursday,GB,scotland,Scotland,New Year’s Day
+2026-01-02,Friday,GB,scotland,Scotland,2nd January
+2026-04-03,Friday,GB,scotland,Scotland,Good Friday
+2026-05-04,Monday,GB,scotland,Scotland,Early May bank holiday
+2026-05-25,Monday,GB,scotland,Scotland,Spring bank holiday
+2026-06-15,Monday,GB,scotland,Scotland,World Cup bank holiday
+2026-08-03,Monday,GB,scotland,Scotland,Summer bank holiday
+2026-11-30,Monday,GB,scotland,Scotland,St Andrew’s Day
+2026-12-25,Friday,GB,scotland,Scotland,Christmas Day
+2026-12-28,Monday,GB,scotland,Scotland,Boxing Day
+2027-01-01,Friday,GB,scotland,Scotland,New Year’s Day
+2027-01-04,Monday,GB,scotland,Scotland,2nd January
+2027-03-26,Friday,GB,scotland,Scotland,Good Friday
+2027-05-03,Monday,GB,scotland,Scotland,Early May bank holiday
+2027-05-31,Monday,GB,scotland,Scotland,Spring bank holiday
+2027-08-02,Monday,GB,scotland,Scotland,Summer bank holiday
+2027-11-30,Tuesday,GB,scotland,Scotland,St Andrew’s Day
+2027-12-27,Monday,GB,scotland,Scotland,Christmas Day
+2027-12-28,Tuesday,GB,scotland,Scotland,Boxing Day
+2026-01-01,Thursday,GB,northern-ireland,Northern Ireland,New Year’s Day
+2026-03-17,Tuesday,GB,northern-ireland,Northern Ireland,St Patrick’s Day
+2026-04-03,Friday,GB,northern-ireland,Northern Ireland,Good Friday
+2026-04-06,Monday,GB,northern-ireland,Northern Ireland,Easter Monday
+2026-05-04,Monday,GB,northern-ireland,Northern Ireland,Early May bank holiday
+2026-05-25,Monday,GB,northern-ireland,Northern Ireland,Spring bank holiday
+2026-07-13,Monday,GB,northern-ireland,Northern Ireland,Battle of the Boyne (Orangemen’s Day)
+2026-08-31,Monday,GB,northern-ireland,Northern Ireland,Summer bank holiday
+2026-12-25,Friday,GB,northern-ireland,Northern Ireland,Christmas Day
+2026-12-28,Monday,GB,northern-ireland,Northern Ireland,Boxing Day
+2027-01-01,Friday,GB,northern-ireland,Northern Ireland,New Year’s Day
+2027-03-17,Wednesday,GB,northern-ireland,Northern Ireland,St Patrick’s Day
+2027-03-26,Friday,GB,northern-ireland,Northern Ireland,Good Friday
+2027-03-29,Monday,GB,northern-ireland,Northern Ireland,Easter Monday
+2027-05-03,Monday,GB,northern-ireland,Northern Ireland,Early May bank holiday
+2027-05-31,Monday,GB,northern-ireland,Northern Ireland,Spring bank holiday
+2027-07-12,Monday,GB,northern-ireland,Northern Ireland,Battle of the Boyne (Orangemen’s Day)
+2027-08-30,Monday,GB,northern-ireland,Northern Ireland,Summer bank holiday
+2027-12-27,Monday,GB,northern-ireland,Northern Ireland,Christmas Day
+2027-12-28,Tuesday,GB,northern-ireland,Northern Ireland,Boxing Day
+2026-01-01,Thursday,IE,ie,Ireland,New Year’s Day
+2026-02-02,Monday,IE,ie,Ireland,St Brigid’s Day
+2026-03-17,Tuesday,IE,ie,Ireland,St Patrick’s Day
+2026-04-06,Monday,IE,ie,Ireland,Easter Monday
+2026-05-04,Monday,IE,ie,Ireland,May public holiday
+2026-06-01,Monday,IE,ie,Ireland,June public holiday
+2026-08-03,Monday,IE,ie,Ireland,August public holiday
+2026-10-26,Monday,IE,ie,Ireland,October public holiday
+2026-12-25,Friday,IE,ie,Ireland,Christmas Day
+2026-12-26,Saturday,IE,ie,Ireland,St Stephen’s Day
+2027-01-01,Friday,IE,ie,Ireland,New Year’s Day
+2027-02-01,Monday,IE,ie,Ireland,St Brigid’s Day
+2027-03-17,Wednesday,IE,ie,Ireland,St Patrick’s Day
+2027-03-29,Monday,IE,ie,Ireland,Easter Monday
+2027-05-03,Monday,IE,ie,Ireland,May public holiday
+2027-06-07,Monday,IE,ie,Ireland,June public holiday
+2027-08-02,Monday,IE,ie,Ireland,August public holiday
+2027-10-25,Monday,IE,ie,Ireland,October public holiday
+2027-12-25,Saturday,IE,ie,Ireland,Christmas Day
+2027-12-26,Sunday,IE,ie,Ireland,St Stephen’s Day
+2026-01-01,Thursday,DE,de,Germany (nationwide holidays only),Neujahr
+2026-04-03,Friday,DE,de,Germany (nationwide holidays only),Karfreitag
+2026-04-06,Monday,DE,de,Germany (nationwide holidays only),Ostermontag
+2026-05-01,Friday,DE,de,Germany (nationwide holidays only),Tag der Arbeit
+2026-05-14,Thursday,DE,de,Germany (nationwide holidays only),Christi Himmelfahrt
+2026-05-25,Monday,DE,de,Germany (nationwide holidays only),Pfingstmontag
+2026-10-03,Saturday,DE,de,Germany (nationwide holidays only),Tag der Deutschen Einheit
+2026-12-25,Friday,DE,de,Germany (nationwide holidays only),1. Weihnachtstag
+2026-12-26,Saturday,DE,de,Germany (nationwide holidays only),2. Weihnachtstag
+2027-01-01,Friday,DE,de,Germany (nationwide holidays only),Neujahr
+2027-03-26,Friday,DE,de,Germany (nationwide holidays only),Karfreitag
+2027-03-29,Monday,DE,de,Germany (nationwide holidays only),Ostermontag
+2027-05-01,Saturday,DE,de,Germany (nationwide holidays only),Tag der Arbeit
+2027-05-06,Thursday,DE,de,Germany (nationwide holidays only),Christi Himmelfahrt
+2027-05-17,Monday,DE,de,Germany (nationwide holidays only),Pfingstmontag
+2027-10-03,Sunday,DE,de,Germany (nationwide holidays only),Tag der Deutschen Einheit
+2027-12-25,Saturday,DE,de,Germany (nationwide holidays only),1. Weihnachtstag
+2027-12-26,Sunday,DE,de,Germany (nationwide holidays only),2. Weihnachtstag
+2026-01-01,Thursday,DE,bw,Baden-Württemberg,Neujahr
+2026-01-06,Tuesday,DE,bw,Baden-Württemberg,Heilige Drei Könige
+2026-04-03,Friday,DE,bw,Baden-Württemberg,Karfreitag
+2026-04-06,Monday,DE,bw,Baden-Württemberg,Ostermontag
+2026-05-01,Friday,DE,bw,Baden-Württemberg,Tag der Arbeit
+2026-05-14,Thursday,DE,bw,Baden-Württemberg,Christi Himmelfahrt
+2026-05-25,Monday,DE,bw,Baden-Württemberg,Pfingstmontag
+2026-06-04,Thursday,DE,bw,Baden-Württemberg,Fronleichnam
+2026-10-03,Saturday,DE,bw,Baden-Württemberg,Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,bw,Baden-Württemberg,Allerheiligen
+2026-12-25,Friday,DE,bw,Baden-Württemberg,1. Weihnachtstag
+2026-12-26,Saturday,DE,bw,Baden-Württemberg,2. Weihnachtstag
+2027-01-01,Friday,DE,bw,Baden-Württemberg,Neujahr
+2027-01-06,Wednesday,DE,bw,Baden-Württemberg,Heilige Drei Könige
+2027-03-26,Friday,DE,bw,Baden-Württemberg,Karfreitag
+2027-03-29,Monday,DE,bw,Baden-Württemberg,Ostermontag
+2027-05-01,Saturday,DE,bw,Baden-Württemberg,Tag der Arbeit
+2027-05-06,Thursday,DE,bw,Baden-Württemberg,Christi Himmelfahrt
+2027-05-17,Monday,DE,bw,Baden-Württemberg,Pfingstmontag
+2027-05-27,Thursday,DE,bw,Baden-Württemberg,Fronleichnam
+2027-10-03,Sunday,DE,bw,Baden-Württemberg,Tag der Deutschen Einheit
+2027-11-01,Monday,DE,bw,Baden-Württemberg,Allerheiligen
+2027-12-25,Saturday,DE,bw,Baden-Württemberg,1. Weihnachtstag
+2027-12-26,Sunday,DE,bw,Baden-Württemberg,2. Weihnachtstag
+2026-01-01,Thursday,DE,by,Bayern (without Mariä Himmelfahrt),Neujahr
+2026-01-06,Tuesday,DE,by,Bayern (without Mariä Himmelfahrt),Heilige Drei Könige
+2026-04-03,Friday,DE,by,Bayern (without Mariä Himmelfahrt),Karfreitag
+2026-04-06,Monday,DE,by,Bayern (without Mariä Himmelfahrt),Ostermontag
+2026-05-01,Friday,DE,by,Bayern (without Mariä Himmelfahrt),Tag der Arbeit
+2026-05-14,Thursday,DE,by,Bayern (without Mariä Himmelfahrt),Christi Himmelfahrt
+2026-05-25,Monday,DE,by,Bayern (without Mariä Himmelfahrt),Pfingstmontag
+2026-06-04,Thursday,DE,by,Bayern (without Mariä Himmelfahrt),Fronleichnam
+2026-10-03,Saturday,DE,by,Bayern (without Mariä Himmelfahrt),Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,by,Bayern (without Mariä Himmelfahrt),Allerheiligen
+2026-12-25,Friday,DE,by,Bayern (without Mariä Himmelfahrt),1. Weihnachtstag
+2026-12-26,Saturday,DE,by,Bayern (without Mariä Himmelfahrt),2. Weihnachtstag
+2027-01-01,Friday,DE,by,Bayern (without Mariä Himmelfahrt),Neujahr
+2027-01-06,Wednesday,DE,by,Bayern (without Mariä Himmelfahrt),Heilige Drei Könige
+2027-03-26,Friday,DE,by,Bayern (without Mariä Himmelfahrt),Karfreitag
+2027-03-29,Monday,DE,by,Bayern (without Mariä Himmelfahrt),Ostermontag
+2027-05-01,Saturday,DE,by,Bayern (without Mariä Himmelfahrt),Tag der Arbeit
+2027-05-06,Thursday,DE,by,Bayern (without Mariä Himmelfahrt),Christi Himmelfahrt
+2027-05-17,Monday,DE,by,Bayern (without Mariä Himmelfahrt),Pfingstmontag
+2027-05-27,Thursday,DE,by,Bayern (without Mariä Himmelfahrt),Fronleichnam
+2027-10-03,Sunday,DE,by,Bayern (without Mariä Himmelfahrt),Tag der Deutschen Einheit
+2027-11-01,Monday,DE,by,Bayern (without Mariä Himmelfahrt),Allerheiligen
+2027-12-25,Saturday,DE,by,Bayern (without Mariä Himmelfahrt),1. Weihnachtstag
+2027-12-26,Sunday,DE,by,Bayern (without Mariä Himmelfahrt),2. Weihnachtstag
+2026-01-01,Thursday,DE,by15,Bayern (with Mariä Himmelfahrt),Neujahr
+2026-01-06,Tuesday,DE,by15,Bayern (with Mariä Himmelfahrt),Heilige Drei Könige
+2026-04-03,Friday,DE,by15,Bayern (with Mariä Himmelfahrt),Karfreitag
+2026-04-06,Monday,DE,by15,Bayern (with Mariä Himmelfahrt),Ostermontag
+2026-05-01,Friday,DE,by15,Bayern (with Mariä Himmelfahrt),Tag der Arbeit
+2026-05-14,Thursday,DE,by15,Bayern (with Mariä Himmelfahrt),Christi Himmelfahrt
+2026-05-25,Monday,DE,by15,Bayern (with Mariä Himmelfahrt),Pfingstmontag
+2026-06-04,Thursday,DE,by15,Bayern (with Mariä Himmelfahrt),Fronleichnam
+2026-08-15,Saturday,DE,by15,Bayern (with Mariä Himmelfahrt),Mariä Himmelfahrt
+2026-10-03,Saturday,DE,by15,Bayern (with Mariä Himmelfahrt),Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,by15,Bayern (with Mariä Himmelfahrt),Allerheiligen
+2026-12-25,Friday,DE,by15,Bayern (with Mariä Himmelfahrt),1. Weihnachtstag
+2026-12-26,Saturday,DE,by15,Bayern (with Mariä Himmelfahrt),2. Weihnachtstag
+2027-01-01,Friday,DE,by15,Bayern (with Mariä Himmelfahrt),Neujahr
+2027-01-06,Wednesday,DE,by15,Bayern (with Mariä Himmelfahrt),Heilige Drei Könige
+2027-03-26,Friday,DE,by15,Bayern (with Mariä Himmelfahrt),Karfreitag
+2027-03-29,Monday,DE,by15,Bayern (with Mariä Himmelfahrt),Ostermontag
+2027-05-01,Saturday,DE,by15,Bayern (with Mariä Himmelfahrt),Tag der Arbeit
+2027-05-06,Thursday,DE,by15,Bayern (with Mariä Himmelfahrt),Christi Himmelfahrt
+2027-05-17,Monday,DE,by15,Bayern (with Mariä Himmelfahrt),Pfingstmontag
+2027-05-27,Thursday,DE,by15,Bayern (with Mariä Himmelfahrt),Fronleichnam
+2027-08-15,Sunday,DE,by15,Bayern (with Mariä Himmelfahrt),Mariä Himmelfahrt
+2027-10-03,Sunday,DE,by15,Bayern (with Mariä Himmelfahrt),Tag der Deutschen Einheit
+2027-11-01,Monday,DE,by15,Bayern (with Mariä Himmelfahrt),Allerheiligen
+2027-12-25,Saturday,DE,by15,Bayern (with Mariä Himmelfahrt),1. Weihnachtstag
+2027-12-26,Sunday,DE,by15,Bayern (with Mariä Himmelfahrt),2. Weihnachtstag
+2026-01-01,Thursday,DE,augsburg,Bayern: Augsburg,Neujahr
+2026-01-06,Tuesday,DE,augsburg,Bayern: Augsburg,Heilige Drei Könige
+2026-04-03,Friday,DE,augsburg,Bayern: Augsburg,Karfreitag
+2026-04-06,Monday,DE,augsburg,Bayern: Augsburg,Ostermontag
+2026-05-01,Friday,DE,augsburg,Bayern: Augsburg,Tag der Arbeit
+2026-05-14,Thursday,DE,augsburg,Bayern: Augsburg,Christi Himmelfahrt
+2026-05-25,Monday,DE,augsburg,Bayern: Augsburg,Pfingstmontag
+2026-06-04,Thursday,DE,augsburg,Bayern: Augsburg,Fronleichnam
+2026-08-08,Saturday,DE,augsburg,Bayern: Augsburg,Friedensfest
+2026-08-15,Saturday,DE,augsburg,Bayern: Augsburg,Mariä Himmelfahrt
+2026-10-03,Saturday,DE,augsburg,Bayern: Augsburg,Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,augsburg,Bayern: Augsburg,Allerheiligen
+2026-12-25,Friday,DE,augsburg,Bayern: Augsburg,1. Weihnachtstag
+2026-12-26,Saturday,DE,augsburg,Bayern: Augsburg,2. Weihnachtstag
+2027-01-01,Friday,DE,augsburg,Bayern: Augsburg,Neujahr
+2027-01-06,Wednesday,DE,augsburg,Bayern: Augsburg,Heilige Drei Könige
+2027-03-26,Friday,DE,augsburg,Bayern: Augsburg,Karfreitag
+2027-03-29,Monday,DE,augsburg,Bayern: Augsburg,Ostermontag
+2027-05-01,Saturday,DE,augsburg,Bayern: Augsburg,Tag der Arbeit
+2027-05-06,Thursday,DE,augsburg,Bayern: Augsburg,Christi Himmelfahrt
+2027-05-17,Monday,DE,augsburg,Bayern: Augsburg,Pfingstmontag
+2027-05-27,Thursday,DE,augsburg,Bayern: Augsburg,Fronleichnam
+2027-08-08,Sunday,DE,augsburg,Bayern: Augsburg,Friedensfest
+2027-08-15,Sunday,DE,augsburg,Bayern: Augsburg,Mariä Himmelfahrt
+2027-10-03,Sunday,DE,augsburg,Bayern: Augsburg,Tag der Deutschen Einheit
+2027-11-01,Monday,DE,augsburg,Bayern: Augsburg,Allerheiligen
+2027-12-25,Saturday,DE,augsburg,Bayern: Augsburg,1. Weihnachtstag
+2027-12-26,Sunday,DE,augsburg,Bayern: Augsburg,2. Weihnachtstag
+2026-01-01,Thursday,DE,be,Berlin,Neujahr
+2026-03-08,Sunday,DE,be,Berlin,Internationaler Frauentag
+2026-04-03,Friday,DE,be,Berlin,Karfreitag
+2026-04-06,Monday,DE,be,Berlin,Ostermontag
+2026-05-01,Friday,DE,be,Berlin,Tag der Arbeit
+2026-05-14,Thursday,DE,be,Berlin,Christi Himmelfahrt
+2026-05-25,Monday,DE,be,Berlin,Pfingstmontag
+2026-10-03,Saturday,DE,be,Berlin,Tag der Deutschen Einheit
+2026-12-25,Friday,DE,be,Berlin,1. Weihnachtstag
+2026-12-26,Saturday,DE,be,Berlin,2. Weihnachtstag
+2027-01-01,Friday,DE,be,Berlin,Neujahr
+2027-03-08,Monday,DE,be,Berlin,Internationaler Frauentag
+2027-03-26,Friday,DE,be,Berlin,Karfreitag
+2027-03-29,Monday,DE,be,Berlin,Ostermontag
+2027-05-01,Saturday,DE,be,Berlin,Tag der Arbeit
+2027-05-06,Thursday,DE,be,Berlin,Christi Himmelfahrt
+2027-05-17,Monday,DE,be,Berlin,Pfingstmontag
+2027-10-03,Sunday,DE,be,Berlin,Tag der Deutschen Einheit
+2027-12-25,Saturday,DE,be,Berlin,1. Weihnachtstag
+2027-12-26,Sunday,DE,be,Berlin,2. Weihnachtstag
+2026-01-01,Thursday,DE,bb,Brandenburg,Neujahr
+2026-04-03,Friday,DE,bb,Brandenburg,Karfreitag
+2026-04-05,Sunday,DE,bb,Brandenburg,Ostersonntag
+2026-04-06,Monday,DE,bb,Brandenburg,Ostermontag
+2026-05-01,Friday,DE,bb,Brandenburg,Tag der Arbeit
+2026-05-14,Thursday,DE,bb,Brandenburg,Christi Himmelfahrt
+2026-05-24,Sunday,DE,bb,Brandenburg,Pfingstsonntag
+2026-05-25,Monday,DE,bb,Brandenburg,Pfingstmontag
+2026-10-03,Saturday,DE,bb,Brandenburg,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,bb,Brandenburg,Reformationstag
+2026-12-25,Friday,DE,bb,Brandenburg,1. Weihnachtstag
+2026-12-26,Saturday,DE,bb,Brandenburg,2. Weihnachtstag
+2027-01-01,Friday,DE,bb,Brandenburg,Neujahr
+2027-03-26,Friday,DE,bb,Brandenburg,Karfreitag
+2027-03-28,Sunday,DE,bb,Brandenburg,Ostersonntag
+2027-03-29,Monday,DE,bb,Brandenburg,Ostermontag
+2027-05-01,Saturday,DE,bb,Brandenburg,Tag der Arbeit
+2027-05-06,Thursday,DE,bb,Brandenburg,Christi Himmelfahrt
+2027-05-16,Sunday,DE,bb,Brandenburg,Pfingstsonntag
+2027-05-17,Monday,DE,bb,Brandenburg,Pfingstmontag
+2027-10-03,Sunday,DE,bb,Brandenburg,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,bb,Brandenburg,Reformationstag
+2027-12-25,Saturday,DE,bb,Brandenburg,1. Weihnachtstag
+2027-12-26,Sunday,DE,bb,Brandenburg,2. Weihnachtstag
+2026-01-01,Thursday,DE,hb,Bremen,Neujahr
+2026-04-03,Friday,DE,hb,Bremen,Karfreitag
+2026-04-06,Monday,DE,hb,Bremen,Ostermontag
+2026-05-01,Friday,DE,hb,Bremen,Tag der Arbeit
+2026-05-14,Thursday,DE,hb,Bremen,Christi Himmelfahrt
+2026-05-25,Monday,DE,hb,Bremen,Pfingstmontag
+2026-10-03,Saturday,DE,hb,Bremen,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,hb,Bremen,Reformationstag
+2026-12-25,Friday,DE,hb,Bremen,1. Weihnachtstag
+2026-12-26,Saturday,DE,hb,Bremen,2. Weihnachtstag
+2027-01-01,Friday,DE,hb,Bremen,Neujahr
+2027-03-26,Friday,DE,hb,Bremen,Karfreitag
+2027-03-29,Monday,DE,hb,Bremen,Ostermontag
+2027-05-01,Saturday,DE,hb,Bremen,Tag der Arbeit
+2027-05-06,Thursday,DE,hb,Bremen,Christi Himmelfahrt
+2027-05-17,Monday,DE,hb,Bremen,Pfingstmontag
+2027-10-03,Sunday,DE,hb,Bremen,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,hb,Bremen,Reformationstag
+2027-12-25,Saturday,DE,hb,Bremen,1. Weihnachtstag
+2027-12-26,Sunday,DE,hb,Bremen,2. Weihnachtstag
+2026-01-01,Thursday,DE,hh,Hamburg,Neujahr
+2026-04-03,Friday,DE,hh,Hamburg,Karfreitag
+2026-04-06,Monday,DE,hh,Hamburg,Ostermontag
+2026-05-01,Friday,DE,hh,Hamburg,Tag der Arbeit
+2026-05-14,Thursday,DE,hh,Hamburg,Christi Himmelfahrt
+2026-05-25,Monday,DE,hh,Hamburg,Pfingstmontag
+2026-10-03,Saturday,DE,hh,Hamburg,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,hh,Hamburg,Reformationstag
+2026-12-25,Friday,DE,hh,Hamburg,1. Weihnachtstag
+2026-12-26,Saturday,DE,hh,Hamburg,2. Weihnachtstag
+2027-01-01,Friday,DE,hh,Hamburg,Neujahr
+2027-03-26,Friday,DE,hh,Hamburg,Karfreitag
+2027-03-29,Monday,DE,hh,Hamburg,Ostermontag
+2027-05-01,Saturday,DE,hh,Hamburg,Tag der Arbeit
+2027-05-06,Thursday,DE,hh,Hamburg,Christi Himmelfahrt
+2027-05-17,Monday,DE,hh,Hamburg,Pfingstmontag
+2027-10-03,Sunday,DE,hh,Hamburg,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,hh,Hamburg,Reformationstag
+2027-12-25,Saturday,DE,hh,Hamburg,1. Weihnachtstag
+2027-12-26,Sunday,DE,hh,Hamburg,2. Weihnachtstag
+2026-01-01,Thursday,DE,he,Hessen,Neujahr
+2026-04-03,Friday,DE,he,Hessen,Karfreitag
+2026-04-06,Monday,DE,he,Hessen,Ostermontag
+2026-05-01,Friday,DE,he,Hessen,Tag der Arbeit
+2026-05-14,Thursday,DE,he,Hessen,Christi Himmelfahrt
+2026-05-25,Monday,DE,he,Hessen,Pfingstmontag
+2026-06-04,Thursday,DE,he,Hessen,Fronleichnam
+2026-10-03,Saturday,DE,he,Hessen,Tag der Deutschen Einheit
+2026-12-25,Friday,DE,he,Hessen,1. Weihnachtstag
+2026-12-26,Saturday,DE,he,Hessen,2. Weihnachtstag
+2027-01-01,Friday,DE,he,Hessen,Neujahr
+2027-03-26,Friday,DE,he,Hessen,Karfreitag
+2027-03-29,Monday,DE,he,Hessen,Ostermontag
+2027-05-01,Saturday,DE,he,Hessen,Tag der Arbeit
+2027-05-06,Thursday,DE,he,Hessen,Christi Himmelfahrt
+2027-05-17,Monday,DE,he,Hessen,Pfingstmontag
+2027-05-27,Thursday,DE,he,Hessen,Fronleichnam
+2027-10-03,Sunday,DE,he,Hessen,Tag der Deutschen Einheit
+2027-12-25,Saturday,DE,he,Hessen,1. Weihnachtstag
+2027-12-26,Sunday,DE,he,Hessen,2. Weihnachtstag
+2026-01-01,Thursday,DE,mv,Mecklenburg-Vorpommern,Neujahr
+2026-03-08,Sunday,DE,mv,Mecklenburg-Vorpommern,Internationaler Frauentag
+2026-04-03,Friday,DE,mv,Mecklenburg-Vorpommern,Karfreitag
+2026-04-06,Monday,DE,mv,Mecklenburg-Vorpommern,Ostermontag
+2026-05-01,Friday,DE,mv,Mecklenburg-Vorpommern,Tag der Arbeit
+2026-05-14,Thursday,DE,mv,Mecklenburg-Vorpommern,Christi Himmelfahrt
+2026-05-25,Monday,DE,mv,Mecklenburg-Vorpommern,Pfingstmontag
+2026-10-03,Saturday,DE,mv,Mecklenburg-Vorpommern,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,mv,Mecklenburg-Vorpommern,Reformationstag
+2026-12-25,Friday,DE,mv,Mecklenburg-Vorpommern,1. Weihnachtstag
+2026-12-26,Saturday,DE,mv,Mecklenburg-Vorpommern,2. Weihnachtstag
+2027-01-01,Friday,DE,mv,Mecklenburg-Vorpommern,Neujahr
+2027-03-08,Monday,DE,mv,Mecklenburg-Vorpommern,Internationaler Frauentag
+2027-03-26,Friday,DE,mv,Mecklenburg-Vorpommern,Karfreitag
+2027-03-29,Monday,DE,mv,Mecklenburg-Vorpommern,Ostermontag
+2027-05-01,Saturday,DE,mv,Mecklenburg-Vorpommern,Tag der Arbeit
+2027-05-06,Thursday,DE,mv,Mecklenburg-Vorpommern,Christi Himmelfahrt
+2027-05-17,Monday,DE,mv,Mecklenburg-Vorpommern,Pfingstmontag
+2027-10-03,Sunday,DE,mv,Mecklenburg-Vorpommern,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,mv,Mecklenburg-Vorpommern,Reformationstag
+2027-12-25,Saturday,DE,mv,Mecklenburg-Vorpommern,1. Weihnachtstag
+2027-12-26,Sunday,DE,mv,Mecklenburg-Vorpommern,2. Weihnachtstag
+2026-01-01,Thursday,DE,ni,Niedersachsen,Neujahr
+2026-04-03,Friday,DE,ni,Niedersachsen,Karfreitag
+2026-04-06,Monday,DE,ni,Niedersachsen,Ostermontag
+2026-05-01,Friday,DE,ni,Niedersachsen,Tag der Arbeit
+2026-05-14,Thursday,DE,ni,Niedersachsen,Christi Himmelfahrt
+2026-05-25,Monday,DE,ni,Niedersachsen,Pfingstmontag
+2026-10-03,Saturday,DE,ni,Niedersachsen,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,ni,Niedersachsen,Reformationstag
+2026-12-25,Friday,DE,ni,Niedersachsen,1. Weihnachtstag
+2026-12-26,Saturday,DE,ni,Niedersachsen,2. Weihnachtstag
+2027-01-01,Friday,DE,ni,Niedersachsen,Neujahr
+2027-03-26,Friday,DE,ni,Niedersachsen,Karfreitag
+2027-03-29,Monday,DE,ni,Niedersachsen,Ostermontag
+2027-05-01,Saturday,DE,ni,Niedersachsen,Tag der Arbeit
+2027-05-06,Thursday,DE,ni,Niedersachsen,Christi Himmelfahrt
+2027-05-17,Monday,DE,ni,Niedersachsen,Pfingstmontag
+2027-10-03,Sunday,DE,ni,Niedersachsen,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,ni,Niedersachsen,Reformationstag
+2027-12-25,Saturday,DE,ni,Niedersachsen,1. Weihnachtstag
+2027-12-26,Sunday,DE,ni,Niedersachsen,2. Weihnachtstag
+2026-01-01,Thursday,DE,nw,Nordrhein-Westfalen,Neujahr
+2026-04-03,Friday,DE,nw,Nordrhein-Westfalen,Karfreitag
+2026-04-06,Monday,DE,nw,Nordrhein-Westfalen,Ostermontag
+2026-05-01,Friday,DE,nw,Nordrhein-Westfalen,Tag der Arbeit
+2026-05-14,Thursday,DE,nw,Nordrhein-Westfalen,Christi Himmelfahrt
+2026-05-25,Monday,DE,nw,Nordrhein-Westfalen,Pfingstmontag
+2026-06-04,Thursday,DE,nw,Nordrhein-Westfalen,Fronleichnam
+2026-10-03,Saturday,DE,nw,Nordrhein-Westfalen,Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,nw,Nordrhein-Westfalen,Allerheiligen
+2026-12-25,Friday,DE,nw,Nordrhein-Westfalen,1. Weihnachtstag
+2026-12-26,Saturday,DE,nw,Nordrhein-Westfalen,2. Weihnachtstag
+2027-01-01,Friday,DE,nw,Nordrhein-Westfalen,Neujahr
+2027-03-26,Friday,DE,nw,Nordrhein-Westfalen,Karfreitag
+2027-03-29,Monday,DE,nw,Nordrhein-Westfalen,Ostermontag
+2027-05-01,Saturday,DE,nw,Nordrhein-Westfalen,Tag der Arbeit
+2027-05-06,Thursday,DE,nw,Nordrhein-Westfalen,Christi Himmelfahrt
+2027-05-17,Monday,DE,nw,Nordrhein-Westfalen,Pfingstmontag
+2027-05-27,Thursday,DE,nw,Nordrhein-Westfalen,Fronleichnam
+2027-10-03,Sunday,DE,nw,Nordrhein-Westfalen,Tag der Deutschen Einheit
+2027-11-01,Monday,DE,nw,Nordrhein-Westfalen,Allerheiligen
+2027-12-25,Saturday,DE,nw,Nordrhein-Westfalen,1. Weihnachtstag
+2027-12-26,Sunday,DE,nw,Nordrhein-Westfalen,2. Weihnachtstag
+2026-01-01,Thursday,DE,rp,Rheinland-Pfalz,Neujahr
+2026-04-03,Friday,DE,rp,Rheinland-Pfalz,Karfreitag
+2026-04-06,Monday,DE,rp,Rheinland-Pfalz,Ostermontag
+2026-05-01,Friday,DE,rp,Rheinland-Pfalz,Tag der Arbeit
+2026-05-14,Thursday,DE,rp,Rheinland-Pfalz,Christi Himmelfahrt
+2026-05-25,Monday,DE,rp,Rheinland-Pfalz,Pfingstmontag
+2026-06-04,Thursday,DE,rp,Rheinland-Pfalz,Fronleichnam
+2026-10-03,Saturday,DE,rp,Rheinland-Pfalz,Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,rp,Rheinland-Pfalz,Allerheiligen
+2026-12-25,Friday,DE,rp,Rheinland-Pfalz,1. Weihnachtstag
+2026-12-26,Saturday,DE,rp,Rheinland-Pfalz,2. Weihnachtstag
+2027-01-01,Friday,DE,rp,Rheinland-Pfalz,Neujahr
+2027-03-26,Friday,DE,rp,Rheinland-Pfalz,Karfreitag
+2027-03-29,Monday,DE,rp,Rheinland-Pfalz,Ostermontag
+2027-05-01,Saturday,DE,rp,Rheinland-Pfalz,Tag der Arbeit
+2027-05-06,Thursday,DE,rp,Rheinland-Pfalz,Christi Himmelfahrt
+2027-05-17,Monday,DE,rp,Rheinland-Pfalz,Pfingstmontag
+2027-05-27,Thursday,DE,rp,Rheinland-Pfalz,Fronleichnam
+2027-10-03,Sunday,DE,rp,Rheinland-Pfalz,Tag der Deutschen Einheit
+2027-11-01,Monday,DE,rp,Rheinland-Pfalz,Allerheiligen
+2027-12-25,Saturday,DE,rp,Rheinland-Pfalz,1. Weihnachtstag
+2027-12-26,Sunday,DE,rp,Rheinland-Pfalz,2. Weihnachtstag
+2026-01-01,Thursday,DE,sl,Saarland,Neujahr
+2026-04-03,Friday,DE,sl,Saarland,Karfreitag
+2026-04-06,Monday,DE,sl,Saarland,Ostermontag
+2026-05-01,Friday,DE,sl,Saarland,Tag der Arbeit
+2026-05-14,Thursday,DE,sl,Saarland,Christi Himmelfahrt
+2026-05-25,Monday,DE,sl,Saarland,Pfingstmontag
+2026-06-04,Thursday,DE,sl,Saarland,Fronleichnam
+2026-08-15,Saturday,DE,sl,Saarland,Mariä Himmelfahrt
+2026-10-03,Saturday,DE,sl,Saarland,Tag der Deutschen Einheit
+2026-11-01,Sunday,DE,sl,Saarland,Allerheiligen
+2026-12-25,Friday,DE,sl,Saarland,1. Weihnachtstag
+2026-12-26,Saturday,DE,sl,Saarland,2. Weihnachtstag
+2027-01-01,Friday,DE,sl,Saarland,Neujahr
+2027-03-26,Friday,DE,sl,Saarland,Karfreitag
+2027-03-29,Monday,DE,sl,Saarland,Ostermontag
+2027-05-01,Saturday,DE,sl,Saarland,Tag der Arbeit
+2027-05-06,Thursday,DE,sl,Saarland,Christi Himmelfahrt
+2027-05-17,Monday,DE,sl,Saarland,Pfingstmontag
+2027-05-27,Thursday,DE,sl,Saarland,Fronleichnam
+2027-08-15,Sunday,DE,sl,Saarland,Mariä Himmelfahrt
+2027-10-03,Sunday,DE,sl,Saarland,Tag der Deutschen Einheit
+2027-11-01,Monday,DE,sl,Saarland,Allerheiligen
+2027-12-25,Saturday,DE,sl,Saarland,1. Weihnachtstag
+2027-12-26,Sunday,DE,sl,Saarland,2. Weihnachtstag
+2026-01-01,Thursday,DE,sn,Sachsen,Neujahr
+2026-04-03,Friday,DE,sn,Sachsen,Karfreitag
+2026-04-06,Monday,DE,sn,Sachsen,Ostermontag
+2026-05-01,Friday,DE,sn,Sachsen,Tag der Arbeit
+2026-05-14,Thursday,DE,sn,Sachsen,Christi Himmelfahrt
+2026-05-25,Monday,DE,sn,Sachsen,Pfingstmontag
+2026-10-03,Saturday,DE,sn,Sachsen,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,sn,Sachsen,Reformationstag
+2026-11-18,Wednesday,DE,sn,Sachsen,Buß- und Bettag
+2026-12-25,Friday,DE,sn,Sachsen,1. Weihnachtstag
+2026-12-26,Saturday,DE,sn,Sachsen,2. Weihnachtstag
+2027-01-01,Friday,DE,sn,Sachsen,Neujahr
+2027-03-26,Friday,DE,sn,Sachsen,Karfreitag
+2027-03-29,Monday,DE,sn,Sachsen,Ostermontag
+2027-05-01,Saturday,DE,sn,Sachsen,Tag der Arbeit
+2027-05-06,Thursday,DE,sn,Sachsen,Christi Himmelfahrt
+2027-05-17,Monday,DE,sn,Sachsen,Pfingstmontag
+2027-10-03,Sunday,DE,sn,Sachsen,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,sn,Sachsen,Reformationstag
+2027-11-17,Wednesday,DE,sn,Sachsen,Buß- und Bettag
+2027-12-25,Saturday,DE,sn,Sachsen,1. Weihnachtstag
+2027-12-26,Sunday,DE,sn,Sachsen,2. Weihnachtstag
+2026-01-01,Thursday,DE,snc,Sachsen (municipalities with Fronleichnam),Neujahr
+2026-04-03,Friday,DE,snc,Sachsen (municipalities with Fronleichnam),Karfreitag
+2026-04-06,Monday,DE,snc,Sachsen (municipalities with Fronleichnam),Ostermontag
+2026-05-01,Friday,DE,snc,Sachsen (municipalities with Fronleichnam),Tag der Arbeit
+2026-05-14,Thursday,DE,snc,Sachsen (municipalities with Fronleichnam),Christi Himmelfahrt
+2026-05-25,Monday,DE,snc,Sachsen (municipalities with Fronleichnam),Pfingstmontag
+2026-06-04,Thursday,DE,snc,Sachsen (municipalities with Fronleichnam),Fronleichnam
+2026-10-03,Saturday,DE,snc,Sachsen (municipalities with Fronleichnam),Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,snc,Sachsen (municipalities with Fronleichnam),Reformationstag
+2026-11-18,Wednesday,DE,snc,Sachsen (municipalities with Fronleichnam),Buß- und Bettag
+2026-12-25,Friday,DE,snc,Sachsen (municipalities with Fronleichnam),1. Weihnachtstag
+2026-12-26,Saturday,DE,snc,Sachsen (municipalities with Fronleichnam),2. Weihnachtstag
+2027-01-01,Friday,DE,snc,Sachsen (municipalities with Fronleichnam),Neujahr
+2027-03-26,Friday,DE,snc,Sachsen (municipalities with Fronleichnam),Karfreitag
+2027-03-29,Monday,DE,snc,Sachsen (municipalities with Fronleichnam),Ostermontag
+2027-05-01,Saturday,DE,snc,Sachsen (municipalities with Fronleichnam),Tag der Arbeit
+2027-05-06,Thursday,DE,snc,Sachsen (municipalities with Fronleichnam),Christi Himmelfahrt
+2027-05-17,Monday,DE,snc,Sachsen (municipalities with Fronleichnam),Pfingstmontag
+2027-05-27,Thursday,DE,snc,Sachsen (municipalities with Fronleichnam),Fronleichnam
+2027-10-03,Sunday,DE,snc,Sachsen (municipalities with Fronleichnam),Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,snc,Sachsen (municipalities with Fronleichnam),Reformationstag
+2027-11-17,Wednesday,DE,snc,Sachsen (municipalities with Fronleichnam),Buß- und Bettag
+2027-12-25,Saturday,DE,snc,Sachsen (municipalities with Fronleichnam),1. Weihnachtstag
+2027-12-26,Sunday,DE,snc,Sachsen (municipalities with Fronleichnam),2. Weihnachtstag
+2026-01-01,Thursday,DE,st,Sachsen-Anhalt,Neujahr
+2026-01-06,Tuesday,DE,st,Sachsen-Anhalt,Heilige Drei Könige
+2026-04-03,Friday,DE,st,Sachsen-Anhalt,Karfreitag
+2026-04-06,Monday,DE,st,Sachsen-Anhalt,Ostermontag
+2026-05-01,Friday,DE,st,Sachsen-Anhalt,Tag der Arbeit
+2026-05-14,Thursday,DE,st,Sachsen-Anhalt,Christi Himmelfahrt
+2026-05-25,Monday,DE,st,Sachsen-Anhalt,Pfingstmontag
+2026-10-03,Saturday,DE,st,Sachsen-Anhalt,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,st,Sachsen-Anhalt,Reformationstag
+2026-12-25,Friday,DE,st,Sachsen-Anhalt,1. Weihnachtstag
+2026-12-26,Saturday,DE,st,Sachsen-Anhalt,2. Weihnachtstag
+2027-01-01,Friday,DE,st,Sachsen-Anhalt,Neujahr
+2027-01-06,Wednesday,DE,st,Sachsen-Anhalt,Heilige Drei Könige
+2027-03-26,Friday,DE,st,Sachsen-Anhalt,Karfreitag
+2027-03-29,Monday,DE,st,Sachsen-Anhalt,Ostermontag
+2027-05-01,Saturday,DE,st,Sachsen-Anhalt,Tag der Arbeit
+2027-05-06,Thursday,DE,st,Sachsen-Anhalt,Christi Himmelfahrt
+2027-05-17,Monday,DE,st,Sachsen-Anhalt,Pfingstmontag
+2027-10-03,Sunday,DE,st,Sachsen-Anhalt,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,st,Sachsen-Anhalt,Reformationstag
+2027-12-25,Saturday,DE,st,Sachsen-Anhalt,1. Weihnachtstag
+2027-12-26,Sunday,DE,st,Sachsen-Anhalt,2. Weihnachtstag
+2026-01-01,Thursday,DE,sh,Schleswig-Holstein,Neujahr
+2026-04-03,Friday,DE,sh,Schleswig-Holstein,Karfreitag
+2026-04-06,Monday,DE,sh,Schleswig-Holstein,Ostermontag
+2026-05-01,Friday,DE,sh,Schleswig-Holstein,Tag der Arbeit
+2026-05-14,Thursday,DE,sh,Schleswig-Holstein,Christi Himmelfahrt
+2026-05-25,Monday,DE,sh,Schleswig-Holstein,Pfingstmontag
+2026-10-03,Saturday,DE,sh,Schleswig-Holstein,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,sh,Schleswig-Holstein,Reformationstag
+2026-12-25,Friday,DE,sh,Schleswig-Holstein,1. Weihnachtstag
+2026-12-26,Saturday,DE,sh,Schleswig-Holstein,2. Weihnachtstag
+2027-01-01,Friday,DE,sh,Schleswig-Holstein,Neujahr
+2027-03-26,Friday,DE,sh,Schleswig-Holstein,Karfreitag
+2027-03-29,Monday,DE,sh,Schleswig-Holstein,Ostermontag
+2027-05-01,Saturday,DE,sh,Schleswig-Holstein,Tag der Arbeit
+2027-05-06,Thursday,DE,sh,Schleswig-Holstein,Christi Himmelfahrt
+2027-05-17,Monday,DE,sh,Schleswig-Holstein,Pfingstmontag
+2027-10-03,Sunday,DE,sh,Schleswig-Holstein,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,sh,Schleswig-Holstein,Reformationstag
+2027-12-25,Saturday,DE,sh,Schleswig-Holstein,1. Weihnachtstag
+2027-12-26,Sunday,DE,sh,Schleswig-Holstein,2. Weihnachtstag
+2026-01-01,Thursday,DE,th,Thüringen,Neujahr
+2026-04-03,Friday,DE,th,Thüringen,Karfreitag
+2026-04-06,Monday,DE,th,Thüringen,Ostermontag
+2026-05-01,Friday,DE,th,Thüringen,Tag der Arbeit
+2026-05-14,Thursday,DE,th,Thüringen,Christi Himmelfahrt
+2026-05-25,Monday,DE,th,Thüringen,Pfingstmontag
+2026-09-20,Sunday,DE,th,Thüringen,Weltkindertag
+2026-10-03,Saturday,DE,th,Thüringen,Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,th,Thüringen,Reformationstag
+2026-12-25,Friday,DE,th,Thüringen,1. Weihnachtstag
+2026-12-26,Saturday,DE,th,Thüringen,2. Weihnachtstag
+2027-01-01,Friday,DE,th,Thüringen,Neujahr
+2027-03-26,Friday,DE,th,Thüringen,Karfreitag
+2027-03-29,Monday,DE,th,Thüringen,Ostermontag
+2027-05-01,Saturday,DE,th,Thüringen,Tag der Arbeit
+2027-05-06,Thursday,DE,th,Thüringen,Christi Himmelfahrt
+2027-05-17,Monday,DE,th,Thüringen,Pfingstmontag
+2027-09-20,Monday,DE,th,Thüringen,Weltkindertag
+2027-10-03,Sunday,DE,th,Thüringen,Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,th,Thüringen,Reformationstag
+2027-12-25,Saturday,DE,th,Thüringen,1. Weihnachtstag
+2027-12-26,Sunday,DE,th,Thüringen,2. Weihnachtstag
+2026-01-01,Thursday,DE,thc,Thüringen (municipalities with Fronleichnam),Neujahr
+2026-04-03,Friday,DE,thc,Thüringen (municipalities with Fronleichnam),Karfreitag
+2026-04-06,Monday,DE,thc,Thüringen (municipalities with Fronleichnam),Ostermontag
+2026-05-01,Friday,DE,thc,Thüringen (municipalities with Fronleichnam),Tag der Arbeit
+2026-05-14,Thursday,DE,thc,Thüringen (municipalities with Fronleichnam),Christi Himmelfahrt
+2026-05-25,Monday,DE,thc,Thüringen (municipalities with Fronleichnam),Pfingstmontag
+2026-06-04,Thursday,DE,thc,Thüringen (municipalities with Fronleichnam),Fronleichnam
+2026-09-20,Sunday,DE,thc,Thüringen (municipalities with Fronleichnam),Weltkindertag
+2026-10-03,Saturday,DE,thc,Thüringen (municipalities with Fronleichnam),Tag der Deutschen Einheit
+2026-10-31,Saturday,DE,thc,Thüringen (municipalities with Fronleichnam),Reformationstag
+2026-12-25,Friday,DE,thc,Thüringen (municipalities with Fronleichnam),1. Weihnachtstag
+2026-12-26,Saturday,DE,thc,Thüringen (municipalities with Fronleichnam),2. Weihnachtstag
+2027-01-01,Friday,DE,thc,Thüringen (municipalities with Fronleichnam),Neujahr
+2027-03-26,Friday,DE,thc,Thüringen (municipalities with Fronleichnam),Karfreitag
+2027-03-29,Monday,DE,thc,Thüringen (municipalities with Fronleichnam),Ostermontag
+2027-05-01,Saturday,DE,thc,Thüringen (municipalities with Fronleichnam),Tag der Arbeit
+2027-05-06,Thursday,DE,thc,Thüringen (municipalities with Fronleichnam),Christi Himmelfahrt
+2027-05-17,Monday,DE,thc,Thüringen (municipalities with Fronleichnam),Pfingstmontag
+2027-05-27,Thursday,DE,thc,Thüringen (municipalities with Fronleichnam),Fronleichnam
+2027-09-20,Monday,DE,thc,Thüringen (municipalities with Fronleichnam),Weltkindertag
+2027-10-03,Sunday,DE,thc,Thüringen (municipalities with Fronleichnam),Tag der Deutschen Einheit
+2027-10-31,Sunday,DE,thc,Thüringen (municipalities with Fronleichnam),Reformationstag
+2027-12-25,Saturday,DE,thc,Thüringen (municipalities with Fronleichnam),1. Weihnachtstag
+2027-12-26,Sunday,DE,thc,Thüringen (municipalities with Fronleichnam),2. Weihnachtstag
+2026-01-01,Thursday,FR,fr,France métropolitaine,1er janvier
+2026-04-06,Monday,FR,fr,France métropolitaine,Lundi de Pâques
+2026-05-01,Friday,FR,fr,France métropolitaine,1er mai
+2026-05-08,Friday,FR,fr,France métropolitaine,8 mai
+2026-05-14,Thursday,FR,fr,France métropolitaine,Ascension
+2026-05-25,Monday,FR,fr,France métropolitaine,Lundi de Pentecôte
+2026-07-14,Tuesday,FR,fr,France métropolitaine,14 juillet
+2026-08-15,Saturday,FR,fr,France métropolitaine,Assomption
+2026-11-01,Sunday,FR,fr,France métropolitaine,Toussaint
+2026-11-11,Wednesday,FR,fr,France métropolitaine,11 novembre
+2026-12-25,Friday,FR,fr,France métropolitaine,Jour de Noël
+2027-01-01,Friday,FR,fr,France métropolitaine,1er janvier
+2027-03-29,Monday,FR,fr,France métropolitaine,Lundi de Pâques
+2027-05-01,Saturday,FR,fr,France métropolitaine,1er mai
+2027-05-06,Thursday,FR,fr,France métropolitaine,Ascension
+2027-05-08,Saturday,FR,fr,France métropolitaine,8 mai
+2027-05-17,Monday,FR,fr,France métropolitaine,Lundi de Pentecôte
+2027-07-14,Wednesday,FR,fr,France métropolitaine,14 juillet
+2027-08-15,Sunday,FR,fr,France métropolitaine,Assomption
+2027-11-01,Monday,FR,fr,France métropolitaine,Toussaint
+2027-11-11,Thursday,FR,fr,France métropolitaine,11 novembre
+2027-12-25,Saturday,FR,fr,France métropolitaine,Jour de Noël
+2026-01-01,Thursday,FR,als,Alsace-Moselle (with Vendredi saint),1er janvier
+2026-04-03,Friday,FR,als,Alsace-Moselle (with Vendredi saint),Vendredi saint
+2026-04-06,Monday,FR,als,Alsace-Moselle (with Vendredi saint),Lundi de Pâques
+2026-05-01,Friday,FR,als,Alsace-Moselle (with Vendredi saint),1er mai
+2026-05-08,Friday,FR,als,Alsace-Moselle (with Vendredi saint),8 mai
+2026-05-14,Thursday,FR,als,Alsace-Moselle (with Vendredi saint),Ascension
+2026-05-25,Monday,FR,als,Alsace-Moselle (with Vendredi saint),Lundi de Pentecôte
+2026-07-14,Tuesday,FR,als,Alsace-Moselle (with Vendredi saint),14 juillet
+2026-08-15,Saturday,FR,als,Alsace-Moselle (with Vendredi saint),Assomption
+2026-11-01,Sunday,FR,als,Alsace-Moselle (with Vendredi saint),Toussaint
+2026-11-11,Wednesday,FR,als,Alsace-Moselle (with Vendredi saint),11 novembre
+2026-12-25,Friday,FR,als,Alsace-Moselle (with Vendredi saint),Jour de Noël
+2026-12-26,Saturday,FR,als,Alsace-Moselle (with Vendredi saint),2ème jour de Noël
+2027-01-01,Friday,FR,als,Alsace-Moselle (with Vendredi saint),1er janvier
+2027-03-26,Friday,FR,als,Alsace-Moselle (with Vendredi saint),Vendredi saint
+2027-03-29,Monday,FR,als,Alsace-Moselle (with Vendredi saint),Lundi de Pâques
+2027-05-01,Saturday,FR,als,Alsace-Moselle (with Vendredi saint),1er mai
+2027-05-06,Thursday,FR,als,Alsace-Moselle (with Vendredi saint),Ascension
+2027-05-08,Saturday,FR,als,Alsace-Moselle (with Vendredi saint),8 mai
+2027-05-17,Monday,FR,als,Alsace-Moselle (with Vendredi saint),Lundi de Pentecôte
+2027-07-14,Wednesday,FR,als,Alsace-Moselle (with Vendredi saint),14 juillet
+2027-08-15,Sunday,FR,als,Alsace-Moselle (with Vendredi saint),Assomption
+2027-11-01,Monday,FR,als,Alsace-Moselle (with Vendredi saint),Toussaint
+2027-11-11,Thursday,FR,als,Alsace-Moselle (with Vendredi saint),11 novembre
+2027-12-25,Saturday,FR,als,Alsace-Moselle (with Vendredi saint),Jour de Noël
+2027-12-26,Sunday,FR,als,Alsace-Moselle (with Vendredi saint),2ème jour de Noël
+2026-01-01,Thursday,FR,als0,Alsace-Moselle (without Vendredi saint),1er janvier
+2026-04-06,Monday,FR,als0,Alsace-Moselle (without Vendredi saint),Lundi de Pâques
+2026-05-01,Friday,FR,als0,Alsace-Moselle (without Vendredi saint),1er mai
+2026-05-08,Friday,FR,als0,Alsace-Moselle (without Vendredi saint),8 mai
+2026-05-14,Thursday,FR,als0,Alsace-Moselle (without Vendredi saint),Ascension
+2026-05-25,Monday,FR,als0,Alsace-Moselle (without Vendredi saint),Lundi de Pentecôte
+2026-07-14,Tuesday,FR,als0,Alsace-Moselle (without Vendredi saint),14 juillet
+2026-08-15,Saturday,FR,als0,Alsace-Moselle (without Vendredi saint),Assomption
+2026-11-01,Sunday,FR,als0,Alsace-Moselle (without Vendredi saint),Toussaint
+2026-11-11,Wednesday,FR,als0,Alsace-Moselle (without Vendredi saint),11 novembre
+2026-12-25,Friday,FR,als0,Alsace-Moselle (without Vendredi saint),Jour de Noël
+2026-12-26,Saturday,FR,als0,Alsace-Moselle (without Vendredi saint),2ème jour de Noël
+2027-01-01,Friday,FR,als0,Alsace-Moselle (without Vendredi saint),1er janvier
+2027-03-29,Monday,FR,als0,Alsace-Moselle (without Vendredi saint),Lundi de Pâques
+2027-05-01,Saturday,FR,als0,Alsace-Moselle (without Vendredi saint),1er mai
+2027-05-06,Thursday,FR,als0,Alsace-Moselle (without Vendredi saint),Ascension
+2027-05-08,Saturday,FR,als0,Alsace-Moselle (without Vendredi saint),8 mai
+2027-05-17,Monday,FR,als0,Alsace-Moselle (without Vendredi saint),Lundi de Pentecôte
+2027-07-14,Wednesday,FR,als0,Alsace-Moselle (without Vendredi saint),14 juillet
+2027-08-15,Sunday,FR,als0,Alsace-Moselle (without Vendredi saint),Assomption
+2027-11-01,Monday,FR,als0,Alsace-Moselle (without Vendredi saint),Toussaint
+2027-11-11,Thursday,FR,als0,Alsace-Moselle (without Vendredi saint),11 novembre
+2027-12-25,Saturday,FR,als0,Alsace-Moselle (without Vendredi saint),Jour de Noël
+2027-12-26,Sunday,FR,als0,Alsace-Moselle (without Vendredi saint),2ème jour de Noël
+2026-01-01,Thursday,FR,guadeloupe,Guadeloupe,1er janvier
+2026-04-06,Monday,FR,guadeloupe,Guadeloupe,Lundi de Pâques
+2026-05-01,Friday,FR,guadeloupe,Guadeloupe,1er mai
+2026-05-08,Friday,FR,guadeloupe,Guadeloupe,8 mai
+2026-05-14,Thursday,FR,guadeloupe,Guadeloupe,Ascension
+2026-05-25,Monday,FR,guadeloupe,Guadeloupe,Lundi de Pentecôte
+2026-05-27,Wednesday,FR,guadeloupe,Guadeloupe,Abolition de l'esclavage
+2026-07-14,Tuesday,FR,guadeloupe,Guadeloupe,14 juillet
+2026-08-15,Saturday,FR,guadeloupe,Guadeloupe,Assomption
+2026-11-01,Sunday,FR,guadeloupe,Guadeloupe,Toussaint
+2026-11-11,Wednesday,FR,guadeloupe,Guadeloupe,11 novembre
+2026-12-25,Friday,FR,guadeloupe,Guadeloupe,Jour de Noël
+2027-01-01,Friday,FR,guadeloupe,Guadeloupe,1er janvier
+2027-03-29,Monday,FR,guadeloupe,Guadeloupe,Lundi de Pâques
+2027-05-01,Saturday,FR,guadeloupe,Guadeloupe,1er mai
+2027-05-06,Thursday,FR,guadeloupe,Guadeloupe,Ascension
+2027-05-08,Saturday,FR,guadeloupe,Guadeloupe,8 mai
+2027-05-17,Monday,FR,guadeloupe,Guadeloupe,Lundi de Pentecôte
+2027-05-27,Thursday,FR,guadeloupe,Guadeloupe,Abolition de l'esclavage
+2027-07-14,Wednesday,FR,guadeloupe,Guadeloupe,14 juillet
+2027-08-15,Sunday,FR,guadeloupe,Guadeloupe,Assomption
+2027-11-01,Monday,FR,guadeloupe,Guadeloupe,Toussaint
+2027-11-11,Thursday,FR,guadeloupe,Guadeloupe,11 novembre
+2027-12-25,Saturday,FR,guadeloupe,Guadeloupe,Jour de Noël
+2026-01-01,Thursday,FR,martinique,Martinique,1er janvier
+2026-04-06,Monday,FR,martinique,Martinique,Lundi de Pâques
+2026-05-01,Friday,FR,martinique,Martinique,1er mai
+2026-05-08,Friday,FR,martinique,Martinique,8 mai
+2026-05-14,Thursday,FR,martinique,Martinique,Ascension
+2026-05-22,Friday,FR,martinique,Martinique,Abolition de l'esclavage
+2026-05-25,Monday,FR,martinique,Martinique,Lundi de Pentecôte
+2026-07-14,Tuesday,FR,martinique,Martinique,14 juillet
+2026-08-15,Saturday,FR,martinique,Martinique,Assomption
+2026-11-01,Sunday,FR,martinique,Martinique,Toussaint
+2026-11-11,Wednesday,FR,martinique,Martinique,11 novembre
+2026-12-25,Friday,FR,martinique,Martinique,Jour de Noël
+2027-01-01,Friday,FR,martinique,Martinique,1er janvier
+2027-03-29,Monday,FR,martinique,Martinique,Lundi de Pâques
+2027-05-01,Saturday,FR,martinique,Martinique,1er mai
+2027-05-06,Thursday,FR,martinique,Martinique,Ascension
+2027-05-08,Saturday,FR,martinique,Martinique,8 mai
+2027-05-17,Monday,FR,martinique,Martinique,Lundi de Pentecôte
+2027-05-22,Saturday,FR,martinique,Martinique,Abolition de l'esclavage
+2027-07-14,Wednesday,FR,martinique,Martinique,14 juillet
+2027-08-15,Sunday,FR,martinique,Martinique,Assomption
+2027-11-01,Monday,FR,martinique,Martinique,Toussaint
+2027-11-11,Thursday,FR,martinique,Martinique,11 novembre
+2027-12-25,Saturday,FR,martinique,Martinique,Jour de Noël
+2026-01-01,Thursday,FR,guyane,Guyane,1er janvier
+2026-04-06,Monday,FR,guyane,Guyane,Lundi de Pâques
+2026-05-01,Friday,FR,guyane,Guyane,1er mai
+2026-05-08,Friday,FR,guyane,Guyane,8 mai
+2026-05-14,Thursday,FR,guyane,Guyane,Ascension
+2026-05-25,Monday,FR,guyane,Guyane,Lundi de Pentecôte
+2026-06-10,Wednesday,FR,guyane,Guyane,Abolition de l'esclavage
+2026-07-14,Tuesday,FR,guyane,Guyane,14 juillet
+2026-08-15,Saturday,FR,guyane,Guyane,Assomption
+2026-11-01,Sunday,FR,guyane,Guyane,Toussaint
+2026-11-11,Wednesday,FR,guyane,Guyane,11 novembre
+2026-12-25,Friday,FR,guyane,Guyane,Jour de Noël
+2027-01-01,Friday,FR,guyane,Guyane,1er janvier
+2027-03-29,Monday,FR,guyane,Guyane,Lundi de Pâques
+2027-05-01,Saturday,FR,guyane,Guyane,1er mai
+2027-05-06,Thursday,FR,guyane,Guyane,Ascension
+2027-05-08,Saturday,FR,guyane,Guyane,8 mai
+2027-05-17,Monday,FR,guyane,Guyane,Lundi de Pentecôte
+2027-06-10,Thursday,FR,guyane,Guyane,Abolition de l'esclavage
+2027-07-14,Wednesday,FR,guyane,Guyane,14 juillet
+2027-08-15,Sunday,FR,guyane,Guyane,Assomption
+2027-11-01,Monday,FR,guyane,Guyane,Toussaint
+2027-11-11,Thursday,FR,guyane,Guyane,11 novembre
+2027-12-25,Saturday,FR,guyane,Guyane,Jour de Noël
+2026-01-01,Thursday,FR,la-reunion,La Réunion,1er janvier
+2026-04-06,Monday,FR,la-reunion,La Réunion,Lundi de Pâques
+2026-05-01,Friday,FR,la-reunion,La Réunion,1er mai
+2026-05-08,Friday,FR,la-reunion,La Réunion,8 mai
+2026-05-14,Thursday,FR,la-reunion,La Réunion,Ascension
+2026-05-25,Monday,FR,la-reunion,La Réunion,Lundi de Pentecôte
+2026-07-14,Tuesday,FR,la-reunion,La Réunion,14 juillet
+2026-08-15,Saturday,FR,la-reunion,La Réunion,Assomption
+2026-11-01,Sunday,FR,la-reunion,La Réunion,Toussaint
+2026-11-11,Wednesday,FR,la-reunion,La Réunion,11 novembre
+2026-12-20,Sunday,FR,la-reunion,La Réunion,Abolition de l'esclavage
+2026-12-25,Friday,FR,la-reunion,La Réunion,Jour de Noël
+2027-01-01,Friday,FR,la-reunion,La Réunion,1er janvier
+2027-03-29,Monday,FR,la-reunion,La Réunion,Lundi de Pâques
+2027-05-01,Saturday,FR,la-reunion,La Réunion,1er mai
+2027-05-06,Thursday,FR,la-reunion,La Réunion,Ascension
+2027-05-08,Saturday,FR,la-reunion,La Réunion,8 mai
+2027-05-17,Monday,FR,la-reunion,La Réunion,Lundi de Pentecôte
+2027-07-14,Wednesday,FR,la-reunion,La Réunion,14 juillet
+2027-08-15,Sunday,FR,la-reunion,La Réunion,Assomption
+2027-11-01,Monday,FR,la-reunion,La Réunion,Toussaint
+2027-11-11,Thursday,FR,la-reunion,La Réunion,11 novembre
+2027-12-20,Monday,FR,la-reunion,La Réunion,Abolition de l'esclavage
+2027-12-25,Saturday,FR,la-reunion,La Réunion,Jour de Noël
+2026-01-01,Thursday,FR,mayotte,Mayotte,1er janvier
+2026-04-06,Monday,FR,mayotte,Mayotte,Lundi de Pâques
+2026-04-27,Monday,FR,mayotte,Mayotte,Abolition de l'esclavage
+2026-05-01,Friday,FR,mayotte,Mayotte,1er mai
+2026-05-08,Friday,FR,mayotte,Mayotte,8 mai
+2026-05-14,Thursday,FR,mayotte,Mayotte,Ascension
+2026-05-25,Monday,FR,mayotte,Mayotte,Lundi de Pentecôte
+2026-07-14,Tuesday,FR,mayotte,Mayotte,14 juillet
+2026-08-15,Saturday,FR,mayotte,Mayotte,Assomption
+2026-11-01,Sunday,FR,mayotte,Mayotte,Toussaint
+2026-11-11,Wednesday,FR,mayotte,Mayotte,11 novembre
+2026-12-25,Friday,FR,mayotte,Mayotte,Jour de Noël
+2027-01-01,Friday,FR,mayotte,Mayotte,1er janvier
+2027-03-29,Monday,FR,mayotte,Mayotte,Lundi de Pâques
+2027-04-27,Tuesday,FR,mayotte,Mayotte,Abolition de l'esclavage
+2027-05-01,Saturday,FR,mayotte,Mayotte,1er mai
+2027-05-06,Thursday,FR,mayotte,Mayotte,Ascension
+2027-05-08,Saturday,FR,mayotte,Mayotte,8 mai
+2027-05-17,Monday,FR,mayotte,Mayotte,Lundi de Pentecôte
+2027-07-14,Wednesday,FR,mayotte,Mayotte,14 juillet
+2027-08-15,Sunday,FR,mayotte,Mayotte,Assomption
+2027-11-01,Monday,FR,mayotte,Mayotte,Toussaint
+2027-11-11,Thursday,FR,mayotte,Mayotte,11 novembre
+2027-12-25,Saturday,FR,mayotte,Mayotte,Jour de Noël

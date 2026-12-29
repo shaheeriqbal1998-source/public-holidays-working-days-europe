@@ -1,0 +1,793 @@
+year,month,country,region_code,region,calendar_days,working_days_mon_fri,working_days_mon_sat
+2026,1,GB,england-and-wales,England and Wales,31,21,26
+2026,2,GB,england-and-wales,England and Wales,28,20,24
+2026,3,GB,england-and-wales,England and Wales,31,22,26
+2026,4,GB,england-and-wales,England and Wales,30,20,24
+2026,5,GB,england-and-wales,England and Wales,31,19,24
+2026,6,GB,england-and-wales,England and Wales,30,22,26
+2026,7,GB,england-and-wales,England and Wales,31,23,27
+2026,8,GB,england-and-wales,England and Wales,31,20,25
+2026,9,GB,england-and-wales,England and Wales,30,22,26
+2026,10,GB,england-and-wales,England and Wales,31,22,27
+2026,11,GB,england-and-wales,England and Wales,30,21,25
+2026,12,GB,england-and-wales,England and Wales,31,21,25
+2027,1,GB,england-and-wales,England and Wales,31,20,25
+2027,2,GB,england-and-wales,England and Wales,28,20,24
+2027,3,GB,england-and-wales,England and Wales,31,21,25
+2027,4,GB,england-and-wales,England and Wales,30,22,26
+2027,5,GB,england-and-wales,England and Wales,31,19,24
+2027,6,GB,england-and-wales,England and Wales,30,22,26
+2027,7,GB,england-and-wales,England and Wales,31,22,27
+2027,8,GB,england-and-wales,England and Wales,31,21,25
+2027,9,GB,england-and-wales,England and Wales,30,22,26
+2027,10,GB,england-and-wales,England and Wales,31,21,26
+2027,11,GB,england-and-wales,England and Wales,30,22,26
+2027,12,GB,england-and-wales,England and Wales,31,21,25
+2026,1,GB,scotland,Scotland,31,20,25
+2026,2,GB,scotland,Scotland,28,20,24
+2026,3,GB,scotland,Scotland,31,22,26
+2026,4,GB,scotland,Scotland,30,21,25
+2026,5,GB,scotland,Scotland,31,19,24
+2026,6,GB,scotland,Scotland,30,21,25
+2026,7,GB,scotland,Scotland,31,23,27
+2026,8,GB,scotland,Scotland,31,20,25
+2026,9,GB,scotland,Scotland,30,22,26
+2026,10,GB,scotland,Scotland,31,22,27
+2026,11,GB,scotland,Scotland,30,20,24
+2026,12,GB,scotland,Scotland,31,21,25
+2027,1,GB,scotland,Scotland,31,19,24
+2027,2,GB,scotland,Scotland,28,20,24
+2027,3,GB,scotland,Scotland,31,22,26
+2027,4,GB,scotland,Scotland,30,22,26
+2027,5,GB,scotland,Scotland,31,19,24
+2027,6,GB,scotland,Scotland,30,22,26
+2027,7,GB,scotland,Scotland,31,22,27
+2027,8,GB,scotland,Scotland,31,21,25
+2027,9,GB,scotland,Scotland,30,22,26
+2027,10,GB,scotland,Scotland,31,21,26
+2027,11,GB,scotland,Scotland,30,21,25
+2027,12,GB,scotland,Scotland,31,21,25
+2026,1,GB,northern-ireland,Northern Ireland,31,21,26
+2026,2,GB,northern-ireland,Northern Ireland,28,20,24
+2026,3,GB,northern-ireland,Northern Ireland,31,21,25
+2026,4,GB,northern-ireland,Northern Ireland,30,20,24
+2026,5,GB,northern-ireland,Northern Ireland,31,19,24
+2026,6,GB,northern-ireland,Northern Ireland,30,22,26
+2026,7,GB,northern-ireland,Northern Ireland,31,22,26
+2026,8,GB,northern-ireland,Northern Ireland,31,20,25
+2026,9,GB,northern-ireland,Northern Ireland,30,22,26
+2026,10,GB,northern-ireland,Northern Ireland,31,22,27
+2026,11,GB,northern-ireland,Northern Ireland,30,21,25
+2026,12,GB,northern-ireland,Northern Ireland,31,21,25
+2027,1,GB,northern-ireland,Northern Ireland,31,20,25
+2027,2,GB,northern-ireland,Northern Ireland,28,20,24
+2027,3,GB,northern-ireland,Northern Ireland,31,20,24
+2027,4,GB,northern-ireland,Northern Ireland,30,22,26
+2027,5,GB,northern-ireland,Northern Ireland,31,19,24
+2027,6,GB,northern-ireland,Northern Ireland,30,22,26
+2027,7,GB,northern-ireland,Northern Ireland,31,21,26
+2027,8,GB,northern-ireland,Northern Ireland,31,21,25
+2027,9,GB,northern-ireland,Northern Ireland,30,22,26
+2027,10,GB,northern-ireland,Northern Ireland,31,21,26
+2027,11,GB,northern-ireland,Northern Ireland,30,22,26
+2027,12,GB,northern-ireland,Northern Ireland,31,21,25
+2026,1,IE,ie,Ireland,31,21,26
+2026,2,IE,ie,Ireland,28,19,23
+2026,3,IE,ie,Ireland,31,21,25
+2026,4,IE,ie,Ireland,30,21,25
+2026,5,IE,ie,Ireland,31,20,25
+2026,6,IE,ie,Ireland,30,21,25
+2026,7,IE,ie,Ireland,31,23,27
+2026,8,IE,ie,Ireland,31,20,25
+2026,9,IE,ie,Ireland,30,22,26
+2026,10,IE,ie,Ireland,31,21,26
+2026,11,IE,ie,Ireland,30,21,25
+2026,12,IE,ie,Ireland,31,22,25
+2027,1,IE,ie,Ireland,31,20,25
+2027,2,IE,ie,Ireland,28,19,23
+2027,3,IE,ie,Ireland,31,21,25
+2027,4,IE,ie,Ireland,30,22,26
+2027,5,IE,ie,Ireland,31,20,25
+2027,6,IE,ie,Ireland,30,21,25
+2027,7,IE,ie,Ireland,31,22,27
+2027,8,IE,ie,Ireland,31,21,25
+2027,9,IE,ie,Ireland,30,22,26
+2027,10,IE,ie,Ireland,31,20,25
+2027,11,IE,ie,Ireland,30,22,26
+2027,12,IE,ie,Ireland,31,23,26
+2026,1,DE,de,Germany (nationwide holidays only),31,21,26
+2026,2,DE,de,Germany (nationwide holidays only),28,20,24
+2026,3,DE,de,Germany (nationwide holidays only),31,22,26
+2026,4,DE,de,Germany (nationwide holidays only),30,20,24
+2026,5,DE,de,Germany (nationwide holidays only),31,18,23
+2026,6,DE,de,Germany (nationwide holidays only),30,22,26
+2026,7,DE,de,Germany (nationwide holidays only),31,23,27
+2026,8,DE,de,Germany (nationwide holidays only),31,21,26
+2026,9,DE,de,Germany (nationwide holidays only),30,22,26
+2026,10,DE,de,Germany (nationwide holidays only),31,22,26
+2026,11,DE,de,Germany (nationwide holidays only),30,21,25
+2026,12,DE,de,Germany (nationwide holidays only),31,22,25
+2027,1,DE,de,Germany (nationwide holidays only),31,20,25
+2027,2,DE,de,Germany (nationwide holidays only),28,20,24
+2027,3,DE,de,Germany (nationwide holidays only),31,21,25
+2027,4,DE,de,Germany (nationwide holidays only),30,22,26
+2027,5,DE,de,Germany (nationwide holidays only),31,19,23
+2027,6,DE,de,Germany (nationwide holidays only),30,22,26
+2027,7,DE,de,Germany (nationwide holidays only),31,22,27
+2027,8,DE,de,Germany (nationwide holidays only),31,22,26
+2027,9,DE,de,Germany (nationwide holidays only),30,22,26
+2027,10,DE,de,Germany (nationwide holidays only),31,21,26
+2027,11,DE,de,Germany (nationwide holidays only),30,22,26
+2027,12,DE,de,Germany (nationwide holidays only),31,23,26
+2026,1,DE,bw,Baden-Württemberg,31,20,25
+2026,2,DE,bw,Baden-Württemberg,28,20,24
+2026,3,DE,bw,Baden-Württemberg,31,22,26
+2026,4,DE,bw,Baden-Württemberg,30,20,24
+2026,5,DE,bw,Baden-Württemberg,31,18,23
+2026,6,DE,bw,Baden-Württemberg,30,21,25
+2026,7,DE,bw,Baden-Württemberg,31,23,27
+2026,8,DE,bw,Baden-Württemberg,31,21,26
+2026,9,DE,bw,Baden-Württemberg,30,22,26
+2026,10,DE,bw,Baden-Württemberg,31,22,26
+2026,11,DE,bw,Baden-Württemberg,30,21,25
+2026,12,DE,bw,Baden-Württemberg,31,22,25
+2027,1,DE,bw,Baden-Württemberg,31,19,24
+2027,2,DE,bw,Baden-Württemberg,28,20,24
+2027,3,DE,bw,Baden-Württemberg,31,21,25
+2027,4,DE,bw,Baden-Württemberg,30,22,26
+2027,5,DE,bw,Baden-Württemberg,31,18,22
+2027,6,DE,bw,Baden-Württemberg,30,22,26
+2027,7,DE,bw,Baden-Württemberg,31,22,27
+2027,8,DE,bw,Baden-Württemberg,31,22,26
+2027,9,DE,bw,Baden-Württemberg,30,22,26
+2027,10,DE,bw,Baden-Württemberg,31,21,26
+2027,11,DE,bw,Baden-Württemberg,30,21,25
+2027,12,DE,bw,Baden-Württemberg,31,23,26
+2026,1,DE,by,Bayern (without Mariä Himmelfahrt),31,20,25
+2026,2,DE,by,Bayern (without Mariä Himmelfahrt),28,20,24
+2026,3,DE,by,Bayern (without Mariä Himmelfahrt),31,22,26
+2026,4,DE,by,Bayern (without Mariä Himmelfahrt),30,20,24
+2026,5,DE,by,Bayern (without Mariä Himmelfahrt),31,18,23
+2026,6,DE,by,Bayern (without Mariä Himmelfahrt),30,21,25
+2026,7,DE,by,Bayern (without Mariä Himmelfahrt),31,23,27
+2026,8,DE,by,Bayern (without Mariä Himmelfahrt),31,21,26
+2026,9,DE,by,Bayern (without Mariä Himmelfahrt),30,22,26
+2026,10,DE,by,Bayern (without Mariä Himmelfahrt),31,22,26
+2026,11,DE,by,Bayern (without Mariä Himmelfahrt),30,21,25
+2026,12,DE,by,Bayern (without Mariä Himmelfahrt),31,22,25
+2027,1,DE,by,Bayern (without Mariä Himmelfahrt),31,19,24
+2027,2,DE,by,Bayern (without Mariä Himmelfahrt),28,20,24
+2027,3,DE,by,Bayern (without Mariä Himmelfahrt),31,21,25
+2027,4,DE,by,Bayern (without Mariä Himmelfahrt),30,22,26
+2027,5,DE,by,Bayern (without Mariä Himmelfahrt),31,18,22
+2027,6,DE,by,Bayern (without Mariä Himmelfahrt),30,22,26
+2027,7,DE,by,Bayern (without Mariä Himmelfahrt),31,22,27
+2027,8,DE,by,Bayern (without Mariä Himmelfahrt),31,22,26
+2027,9,DE,by,Bayern (without Mariä Himmelfahrt),30,22,26
+2027,10,DE,by,Bayern (without Mariä Himmelfahrt),31,21,26
+2027,11,DE,by,Bayern (without Mariä Himmelfahrt),30,21,25
+2027,12,DE,by,Bayern (without Mariä Himmelfahrt),31,23,26
+2026,1,DE,by15,Bayern (with Mariä Himmelfahrt),31,20,25
+2026,2,DE,by15,Bayern (with Mariä Himmelfahrt),28,20,24
+2026,3,DE,by15,Bayern (with Mariä Himmelfahrt),31,22,26
+2026,4,DE,by15,Bayern (with Mariä Himmelfahrt),30,20,24
+2026,5,DE,by15,Bayern (with Mariä Himmelfahrt),31,18,23
+2026,6,DE,by15,Bayern (with Mariä Himmelfahrt),30,21,25
+2026,7,DE,by15,Bayern (with Mariä Himmelfahrt),31,23,27
+2026,8,DE,by15,Bayern (with Mariä Himmelfahrt),31,21,25
+2026,9,DE,by15,Bayern (with Mariä Himmelfahrt),30,22,26
+2026,10,DE,by15,Bayern (with Mariä Himmelfahrt),31,22,26
+2026,11,DE,by15,Bayern (with Mariä Himmelfahrt),30,21,25
+2026,12,DE,by15,Bayern (with Mariä Himmelfahrt),31,22,25
+2027,1,DE,by15,Bayern (with Mariä Himmelfahrt),31,19,24
+2027,2,DE,by15,Bayern (with Mariä Himmelfahrt),28,20,24
+2027,3,DE,by15,Bayern (with Mariä Himmelfahrt),31,21,25
+2027,4,DE,by15,Bayern (with Mariä Himmelfahrt),30,22,26
+2027,5,DE,by15,Bayern (with Mariä Himmelfahrt),31,18,22
+2027,6,DE,by15,Bayern (with Mariä Himmelfahrt),30,22,26
+2027,7,DE,by15,Bayern (with Mariä Himmelfahrt),31,22,27
+2027,8,DE,by15,Bayern (with Mariä Himmelfahrt),31,22,26
+2027,9,DE,by15,Bayern (with Mariä Himmelfahrt),30,22,26
+2027,10,DE,by15,Bayern (with Mariä Himmelfahrt),31,21,26
+2027,11,DE,by15,Bayern (with Mariä Himmelfahrt),30,21,25
+2027,12,DE,by15,Bayern (with Mariä Himmelfahrt),31,23,26
+2026,1,DE,augsburg,Bayern: Augsburg,31,20,25
+2026,2,DE,augsburg,Bayern: Augsburg,28,20,24
+2026,3,DE,augsburg,Bayern: Augsburg,31,22,26
+2026,4,DE,augsburg,Bayern: Augsburg,30,20,24
+2026,5,DE,augsburg,Bayern: Augsburg,31,18,23
+2026,6,DE,augsburg,Bayern: Augsburg,30,21,25
+2026,7,DE,augsburg,Bayern: Augsburg,31,23,27
+2026,8,DE,augsburg,Bayern: Augsburg,31,21,24
+2026,9,DE,augsburg,Bayern: Augsburg,30,22,26
+2026,10,DE,augsburg,Bayern: Augsburg,31,22,26
+2026,11,DE,augsburg,Bayern: Augsburg,30,21,25
+2026,12,DE,augsburg,Bayern: Augsburg,31,22,25
+2027,1,DE,augsburg,Bayern: Augsburg,31,19,24
+2027,2,DE,augsburg,Bayern: Augsburg,28,20,24
+2027,3,DE,augsburg,Bayern: Augsburg,31,21,25
+2027,4,DE,augsburg,Bayern: Augsburg,30,22,26
+2027,5,DE,augsburg,Bayern: Augsburg,31,18,22
+2027,6,DE,augsburg,Bayern: Augsburg,30,22,26
+2027,7,DE,augsburg,Bayern: Augsburg,31,22,27
+2027,8,DE,augsburg,Bayern: Augsburg,31,22,26
+2027,9,DE,augsburg,Bayern: Augsburg,30,22,26
+2027,10,DE,augsburg,Bayern: Augsburg,31,21,26
+2027,11,DE,augsburg,Bayern: Augsburg,30,21,25
+2027,12,DE,augsburg,Bayern: Augsburg,31,23,26
+2026,1,DE,be,Berlin,31,21,26
+2026,2,DE,be,Berlin,28,20,24
+2026,3,DE,be,Berlin,31,22,26
+2026,4,DE,be,Berlin,30,20,24
+2026,5,DE,be,Berlin,31,18,23
+2026,6,DE,be,Berlin,30,22,26
+2026,7,DE,be,Berlin,31,23,27
+2026,8,DE,be,Berlin,31,21,26
+2026,9,DE,be,Berlin,30,22,26
+2026,10,DE,be,Berlin,31,22,26
+2026,11,DE,be,Berlin,30,21,25
+2026,12,DE,be,Berlin,31,22,25
+2027,1,DE,be,Berlin,31,20,25
+2027,2,DE,be,Berlin,28,20,24
+2027,3,DE,be,Berlin,31,20,24
+2027,4,DE,be,Berlin,30,22,26
+2027,5,DE,be,Berlin,31,19,23
+2027,6,DE,be,Berlin,30,22,26
+2027,7,DE,be,Berlin,31,22,27
+2027,8,DE,be,Berlin,31,22,26
+2027,9,DE,be,Berlin,30,22,26
+2027,10,DE,be,Berlin,31,21,26
+2027,11,DE,be,Berlin,30,22,26
+2027,12,DE,be,Berlin,31,23,26
+2026,1,DE,bb,Brandenburg,31,21,26
+2026,2,DE,bb,Brandenburg,28,20,24
+2026,3,DE,bb,Brandenburg,31,22,26
+2026,4,DE,bb,Brandenburg,30,20,24
+2026,5,DE,bb,Brandenburg,31,18,23
+2026,6,DE,bb,Brandenburg,30,22,26
+2026,7,DE,bb,Brandenburg,31,23,27
+2026,8,DE,bb,Brandenburg,31,21,26
+2026,9,DE,bb,Brandenburg,30,22,26
+2026,10,DE,bb,Brandenburg,31,22,25
+2026,11,DE,bb,Brandenburg,30,21,25
+2026,12,DE,bb,Brandenburg,31,22,25
+2027,1,DE,bb,Brandenburg,31,20,25
+2027,2,DE,bb,Brandenburg,28,20,24
+2027,3,DE,bb,Brandenburg,31,21,25
+2027,4,DE,bb,Brandenburg,30,22,26
+2027,5,DE,bb,Brandenburg,31,19,23
+2027,6,DE,bb,Brandenburg,30,22,26
+2027,7,DE,bb,Brandenburg,31,22,27
+2027,8,DE,bb,Brandenburg,31,22,26
+2027,9,DE,bb,Brandenburg,30,22,26
+2027,10,DE,bb,Brandenburg,31,21,26
+2027,11,DE,bb,Brandenburg,30,22,26
+2027,12,DE,bb,Brandenburg,31,23,26
+2026,1,DE,hb,Bremen,31,21,26
+2026,2,DE,hb,Bremen,28,20,24
+2026,3,DE,hb,Bremen,31,22,26
+2026,4,DE,hb,Bremen,30,20,24
+2026,5,DE,hb,Bremen,31,18,23
+2026,6,DE,hb,Bremen,30,22,26
+2026,7,DE,hb,Bremen,31,23,27
+2026,8,DE,hb,Bremen,31,21,26
+2026,9,DE,hb,Bremen,30,22,26
+2026,10,DE,hb,Bremen,31,22,25
+2026,11,DE,hb,Bremen,30,21,25
+2026,12,DE,hb,Bremen,31,22,25
+2027,1,DE,hb,Bremen,31,20,25
+2027,2,DE,hb,Bremen,28,20,24
+2027,3,DE,hb,Bremen,31,21,25
+2027,4,DE,hb,Bremen,30,22,26
+2027,5,DE,hb,Bremen,31,19,23
+2027,6,DE,hb,Bremen,30,22,26
+2027,7,DE,hb,Bremen,31,22,27
+2027,8,DE,hb,Bremen,31,22,26
+2027,9,DE,hb,Bremen,30,22,26
+2027,10,DE,hb,Bremen,31,21,26
+2027,11,DE,hb,Bremen,30,22,26
+2027,12,DE,hb,Bremen,31,23,26
+2026,1,DE,hh,Hamburg,31,21,26
+2026,2,DE,hh,Hamburg,28,20,24
+2026,3,DE,hh,Hamburg,31,22,26
+2026,4,DE,hh,Hamburg,30,20,24
+2026,5,DE,hh,Hamburg,31,18,23
+2026,6,DE,hh,Hamburg,30,22,26
+2026,7,DE,hh,Hamburg,31,23,27
+2026,8,DE,hh,Hamburg,31,21,26
+2026,9,DE,hh,Hamburg,30,22,26
+2026,10,DE,hh,Hamburg,31,22,25
+2026,11,DE,hh,Hamburg,30,21,25
+2026,12,DE,hh,Hamburg,31,22,25
+2027,1,DE,hh,Hamburg,31,20,25
+2027,2,DE,hh,Hamburg,28,20,24
+2027,3,DE,hh,Hamburg,31,21,25
+2027,4,DE,hh,Hamburg,30,22,26
+2027,5,DE,hh,Hamburg,31,19,23
+2027,6,DE,hh,Hamburg,30,22,26
+2027,7,DE,hh,Hamburg,31,22,27
+2027,8,DE,hh,Hamburg,31,22,26
+2027,9,DE,hh,Hamburg,30,22,26
+2027,10,DE,hh,Hamburg,31,21,26
+2027,11,DE,hh,Hamburg,30,22,26
+2027,12,DE,hh,Hamburg,31,23,26
+2026,1,DE,he,Hessen,31,21,26
+2026,2,DE,he,Hessen,28,20,24
+2026,3,DE,he,Hessen,31,22,26
+2026,4,DE,he,Hessen,30,20,24
+2026,5,DE,he,Hessen,31,18,23
+2026,6,DE,he,Hessen,30,21,25
+2026,7,DE,he,Hessen,31,23,27
+2026,8,DE,he,Hessen,31,21,26
+2026,9,DE,he,Hessen,30,22,26
+2026,10,DE,he,Hessen,31,22,26
+2026,11,DE,he,Hessen,30,21,25
+2026,12,DE,he,Hessen,31,22,25
+2027,1,DE,he,Hessen,31,20,25
+2027,2,DE,he,Hessen,28,20,24
+2027,3,DE,he,Hessen,31,21,25
+2027,4,DE,he,Hessen,30,22,26
+2027,5,DE,he,Hessen,31,18,22
+2027,6,DE,he,Hessen,30,22,26
+2027,7,DE,he,Hessen,31,22,27
+2027,8,DE,he,Hessen,31,22,26
+2027,9,DE,he,Hessen,30,22,26
+2027,10,DE,he,Hessen,31,21,26
+2027,11,DE,he,Hessen,30,22,26
+2027,12,DE,he,Hessen,31,23,26
+2026,1,DE,mv,Mecklenburg-Vorpommern,31,21,26
+2026,2,DE,mv,Mecklenburg-Vorpommern,28,20,24
+2026,3,DE,mv,Mecklenburg-Vorpommern,31,22,26
+2026,4,DE,mv,Mecklenburg-Vorpommern,30,20,24
+2026,5,DE,mv,Mecklenburg-Vorpommern,31,18,23
+2026,6,DE,mv,Mecklenburg-Vorpommern,30,22,26
+2026,7,DE,mv,Mecklenburg-Vorpommern,31,23,27
+2026,8,DE,mv,Mecklenburg-Vorpommern,31,21,26
+2026,9,DE,mv,Mecklenburg-Vorpommern,30,22,26
+2026,10,DE,mv,Mecklenburg-Vorpommern,31,22,25
+2026,11,DE,mv,Mecklenburg-Vorpommern,30,21,25
+2026,12,DE,mv,Mecklenburg-Vorpommern,31,22,25
+2027,1,DE,mv,Mecklenburg-Vorpommern,31,20,25
+2027,2,DE,mv,Mecklenburg-Vorpommern,28,20,24
+2027,3,DE,mv,Mecklenburg-Vorpommern,31,20,24
+2027,4,DE,mv,Mecklenburg-Vorpommern,30,22,26
+2027,5,DE,mv,Mecklenburg-Vorpommern,31,19,23
+2027,6,DE,mv,Mecklenburg-Vorpommern,30,22,26
+2027,7,DE,mv,Mecklenburg-Vorpommern,31,22,27
+2027,8,DE,mv,Mecklenburg-Vorpommern,31,22,26
+2027,9,DE,mv,Mecklenburg-Vorpommern,30,22,26
+2027,10,DE,mv,Mecklenburg-Vorpommern,31,21,26
+2027,11,DE,mv,Mecklenburg-Vorpommern,30,22,26
+2027,12,DE,mv,Mecklenburg-Vorpommern,31,23,26
+2026,1,DE,ni,Niedersachsen,31,21,26
+2026,2,DE,ni,Niedersachsen,28,20,24
+2026,3,DE,ni,Niedersachsen,31,22,26
+2026,4,DE,ni,Niedersachsen,30,20,24
+2026,5,DE,ni,Niedersachsen,31,18,23
+2026,6,DE,ni,Niedersachsen,30,22,26
+2026,7,DE,ni,Niedersachsen,31,23,27
+2026,8,DE,ni,Niedersachsen,31,21,26
+2026,9,DE,ni,Niedersachsen,30,22,26
+2026,10,DE,ni,Niedersachsen,31,22,25
+2026,11,DE,ni,Niedersachsen,30,21,25
+2026,12,DE,ni,Niedersachsen,31,22,25
+2027,1,DE,ni,Niedersachsen,31,20,25
+2027,2,DE,ni,Niedersachsen,28,20,24
+2027,3,DE,ni,Niedersachsen,31,21,25
+2027,4,DE,ni,Niedersachsen,30,22,26
+2027,5,DE,ni,Niedersachsen,31,19,23
+2027,6,DE,ni,Niedersachsen,30,22,26
+2027,7,DE,ni,Niedersachsen,31,22,27
+2027,8,DE,ni,Niedersachsen,31,22,26
+2027,9,DE,ni,Niedersachsen,30,22,26
+2027,10,DE,ni,Niedersachsen,31,21,26
+2027,11,DE,ni,Niedersachsen,30,22,26
+2027,12,DE,ni,Niedersachsen,31,23,26
+2026,1,DE,nw,Nordrhein-Westfalen,31,21,26
+2026,2,DE,nw,Nordrhein-Westfalen,28,20,24
+2026,3,DE,nw,Nordrhein-Westfalen,31,22,26
+2026,4,DE,nw,Nordrhein-Westfalen,30,20,24
+2026,5,DE,nw,Nordrhein-Westfalen,31,18,23
+2026,6,DE,nw,Nordrhein-Westfalen,30,21,25
+2026,7,DE,nw,Nordrhein-Westfalen,31,23,27
+2026,8,DE,nw,Nordrhein-Westfalen,31,21,26
+2026,9,DE,nw,Nordrhein-Westfalen,30,22,26
+2026,10,DE,nw,Nordrhein-Westfalen,31,22,26
+2026,11,DE,nw,Nordrhein-Westfalen,30,21,25
+2026,12,DE,nw,Nordrhein-Westfalen,31,22,25
+2027,1,DE,nw,Nordrhein-Westfalen,31,20,25
+2027,2,DE,nw,Nordrhein-Westfalen,28,20,24
+2027,3,DE,nw,Nordrhein-Westfalen,31,21,25
+2027,4,DE,nw,Nordrhein-Westfalen,30,22,26
+2027,5,DE,nw,Nordrhein-Westfalen,31,18,22
+2027,6,DE,nw,Nordrhein-Westfalen,30,22,26
+2027,7,DE,nw,Nordrhein-Westfalen,31,22,27
+2027,8,DE,nw,Nordrhein-Westfalen,31,22,26
+2027,9,DE,nw,Nordrhein-Westfalen,30,22,26
+2027,10,DE,nw,Nordrhein-Westfalen,31,21,26
+2027,11,DE,nw,Nordrhein-Westfalen,30,21,25
+2027,12,DE,nw,Nordrhein-Westfalen,31,23,26
+2026,1,DE,rp,Rheinland-Pfalz,31,21,26
+2026,2,DE,rp,Rheinland-Pfalz,28,20,24
+2026,3,DE,rp,Rheinland-Pfalz,31,22,26
+2026,4,DE,rp,Rheinland-Pfalz,30,20,24
+2026,5,DE,rp,Rheinland-Pfalz,31,18,23
+2026,6,DE,rp,Rheinland-Pfalz,30,21,25
+2026,7,DE,rp,Rheinland-Pfalz,31,23,27
+2026,8,DE,rp,Rheinland-Pfalz,31,21,26
+2026,9,DE,rp,Rheinland-Pfalz,30,22,26
+2026,10,DE,rp,Rheinland-Pfalz,31,22,26
+2026,11,DE,rp,Rheinland-Pfalz,30,21,25
+2026,12,DE,rp,Rheinland-Pfalz,31,22,25
+2027,1,DE,rp,Rheinland-Pfalz,31,20,25
+2027,2,DE,rp,Rheinland-Pfalz,28,20,24
+2027,3,DE,rp,Rheinland-Pfalz,31,21,25
+2027,4,DE,rp,Rheinland-Pfalz,30,22,26
+2027,5,DE,rp,Rheinland-Pfalz,31,18,22
+2027,6,DE,rp,Rheinland-Pfalz,30,22,26
+2027,7,DE,rp,Rheinland-Pfalz,31,22,27
+2027,8,DE,rp,Rheinland-Pfalz,31,22,26
+2027,9,DE,rp,Rheinland-Pfalz,30,22,26
+2027,10,DE,rp,Rheinland-Pfalz,31,21,26
+2027,11,DE,rp,Rheinland-Pfalz,30,21,25
+2027,12,DE,rp,Rheinland-Pfalz,31,23,26
+2026,1,DE,sl,Saarland,31,21,26
+2026,2,DE,sl,Saarland,28,20,24
+2026,3,DE,sl,Saarland,31,22,26
+2026,4,DE,sl,Saarland,30,20,24
+2026,5,DE,sl,Saarland,31,18,23
+2026,6,DE,sl,Saarland,30,21,25
+2026,7,DE,sl,Saarland,31,23,27
+2026,8,DE,sl,Saarland,31,21,25
+2026,9,DE,sl,Saarland,30,22,26
+2026,10,DE,sl,Saarland,31,22,26
+2026,11,DE,sl,Saarland,30,21,25
+2026,12,DE,sl,Saarland,31,22,25
+2027,1,DE,sl,Saarland,31,20,25
+2027,2,DE,sl,Saarland,28,20,24
+2027,3,DE,sl,Saarland,31,21,25
+2027,4,DE,sl,Saarland,30,22,26
+2027,5,DE,sl,Saarland,31,18,22
+2027,6,DE,sl,Saarland,30,22,26
+2027,7,DE,sl,Saarland,31,22,27
+2027,8,DE,sl,Saarland,31,22,26
+2027,9,DE,sl,Saarland,30,22,26
+2027,10,DE,sl,Saarland,31,21,26
+2027,11,DE,sl,Saarland,30,21,25
+2027,12,DE,sl,Saarland,31,23,26
+2026,1,DE,sn,Sachsen,31,21,26
+2026,2,DE,sn,Sachsen,28,20,24
+2026,3,DE,sn,Sachsen,31,22,26
+2026,4,DE,sn,Sachsen,30,20,24
+2026,5,DE,sn,Sachsen,31,18,23
+2026,6,DE,sn,Sachsen,30,22,26
+2026,7,DE,sn,Sachsen,31,23,27
+2026,8,DE,sn,Sachsen,31,21,26
+2026,9,DE,sn,Sachsen,30,22,26
+2026,10,DE,sn,Sachsen,31,22,25
+2026,11,DE,sn,Sachsen,30,20,24
+2026,12,DE,sn,Sachsen,31,22,25
+2027,1,DE,sn,Sachsen,31,20,25
+2027,2,DE,sn,Sachsen,28,20,24
+2027,3,DE,sn,Sachsen,31,21,25
+2027,4,DE,sn,Sachsen,30,22,26
+2027,5,DE,sn,Sachsen,31,19,23
+2027,6,DE,sn,Sachsen,30,22,26
+2027,7,DE,sn,Sachsen,31,22,27
+2027,8,DE,sn,Sachsen,31,22,26
+2027,9,DE,sn,Sachsen,30,22,26
+2027,10,DE,sn,Sachsen,31,21,26
+2027,11,DE,sn,Sachsen,30,21,25
+2027,12,DE,sn,Sachsen,31,23,26
+2026,1,DE,snc,Sachsen (municipalities with Fronleichnam),31,21,26
+2026,2,DE,snc,Sachsen (municipalities with Fronleichnam),28,20,24
+2026,3,DE,snc,Sachsen (municipalities with Fronleichnam),31,22,26
+2026,4,DE,snc,Sachsen (municipalities with Fronleichnam),30,20,24
+2026,5,DE,snc,Sachsen (municipalities with Fronleichnam),31,18,23
+2026,6,DE,snc,Sachsen (municipalities with Fronleichnam),30,21,25
+2026,7,DE,snc,Sachsen (municipalities with Fronleichnam),31,23,27
+2026,8,DE,snc,Sachsen (municipalities with Fronleichnam),31,21,26
+2026,9,DE,snc,Sachsen (municipalities with Fronleichnam),30,22,26
+2026,10,DE,snc,Sachsen (municipalities with Fronleichnam),31,22,25
+2026,11,DE,snc,Sachsen (municipalities with Fronleichnam),30,20,24
+2026,12,DE,snc,Sachsen (municipalities with Fronleichnam),31,22,25
+2027,1,DE,snc,Sachsen (municipalities with Fronleichnam),31,20,25
+2027,2,DE,snc,Sachsen (municipalities with Fronleichnam),28,20,24
+2027,3,DE,snc,Sachsen (municipalities with Fronleichnam),31,21,25
+2027,4,DE,snc,Sachsen (municipalities with Fronleichnam),30,22,26
+2027,5,DE,snc,Sachsen (municipalities with Fronleichnam),31,18,22
+2027,6,DE,snc,Sachsen (municipalities with Fronleichnam),30,22,26
+2027,7,DE,snc,Sachsen (municipalities with Fronleichnam),31,22,27
+2027,8,DE,snc,Sachsen (municipalities with Fronleichnam),31,22,26
+2027,9,DE,snc,Sachsen (municipalities with Fronleichnam),30,22,26
+2027,10,DE,snc,Sachsen (municipalities with Fronleichnam),31,21,26
+2027,11,DE,snc,Sachsen (municipalities with Fronleichnam),30,21,25
+2027,12,DE,snc,Sachsen (municipalities with Fronleichnam),31,23,26
+2026,1,DE,st,Sachsen-Anhalt,31,20,25
+2026,2,DE,st,Sachsen-Anhalt,28,20,24
+2026,3,DE,st,Sachsen-Anhalt,31,22,26
+2026,4,DE,st,Sachsen-Anhalt,30,20,24
+2026,5,DE,st,Sachsen-Anhalt,31,18,23
+2026,6,DE,st,Sachsen-Anhalt,30,22,26
+2026,7,DE,st,Sachsen-Anhalt,31,23,27
+2026,8,DE,st,Sachsen-Anhalt,31,21,26
+2026,9,DE,st,Sachsen-Anhalt,30,22,26
+2026,10,DE,st,Sachsen-Anhalt,31,22,25
+2026,11,DE,st,Sachsen-Anhalt,30,21,25
+2026,12,DE,st,Sachsen-Anhalt,31,22,25
+2027,1,DE,st,Sachsen-Anhalt,31,19,24
+2027,2,DE,st,Sachsen-Anhalt,28,20,24
+2027,3,DE,st,Sachsen-Anhalt,31,21,25
+2027,4,DE,st,Sachsen-Anhalt,30,22,26
+2027,5,DE,st,Sachsen-Anhalt,31,19,23
+2027,6,DE,st,Sachsen-Anhalt,30,22,26
+2027,7,DE,st,Sachsen-Anhalt,31,22,27
+2027,8,DE,st,Sachsen-Anhalt,31,22,26
+2027,9,DE,st,Sachsen-Anhalt,30,22,26
+2027,10,DE,st,Sachsen-Anhalt,31,21,26
+2027,11,DE,st,Sachsen-Anhalt,30,22,26
+2027,12,DE,st,Sachsen-Anhalt,31,23,26
+2026,1,DE,sh,Schleswig-Holstein,31,21,26
+2026,2,DE,sh,Schleswig-Holstein,28,20,24
+2026,3,DE,sh,Schleswig-Holstein,31,22,26
+2026,4,DE,sh,Schleswig-Holstein,30,20,24
+2026,5,DE,sh,Schleswig-Holstein,31,18,23
+2026,6,DE,sh,Schleswig-Holstein,30,22,26
+2026,7,DE,sh,Schleswig-Holstein,31,23,27
+2026,8,DE,sh,Schleswig-Holstein,31,21,26
+2026,9,DE,sh,Schleswig-Holstein,30,22,26
+2026,10,DE,sh,Schleswig-Holstein,31,22,25
+2026,11,DE,sh,Schleswig-Holstein,30,21,25
+2026,12,DE,sh,Schleswig-Holstein,31,22,25
+2027,1,DE,sh,Schleswig-Holstein,31,20,25
+2027,2,DE,sh,Schleswig-Holstein,28,20,24
+2027,3,DE,sh,Schleswig-Holstein,31,21,25
+2027,4,DE,sh,Schleswig-Holstein,30,22,26
+2027,5,DE,sh,Schleswig-Holstein,31,19,23
+2027,6,DE,sh,Schleswig-Holstein,30,22,26
+2027,7,DE,sh,Schleswig-Holstein,31,22,27
+2027,8,DE,sh,Schleswig-Holstein,31,22,26
+2027,9,DE,sh,Schleswig-Holstein,30,22,26
+2027,10,DE,sh,Schleswig-Holstein,31,21,26
+2027,11,DE,sh,Schleswig-Holstein,30,22,26
+2027,12,DE,sh,Schleswig-Holstein,31,23,26
+2026,1,DE,th,Thüringen,31,21,26
+2026,2,DE,th,Thüringen,28,20,24
+2026,3,DE,th,Thüringen,31,22,26
+2026,4,DE,th,Thüringen,30,20,24
+2026,5,DE,th,Thüringen,31,18,23
+2026,6,DE,th,Thüringen,30,22,26
+2026,7,DE,th,Thüringen,31,23,27
+2026,8,DE,th,Thüringen,31,21,26
+2026,9,DE,th,Thüringen,30,22,26
+2026,10,DE,th,Thüringen,31,22,25
+2026,11,DE,th,Thüringen,30,21,25
+2026,12,DE,th,Thüringen,31,22,25
+2027,1,DE,th,Thüringen,31,20,25
+2027,2,DE,th,Thüringen,28,20,24
+2027,3,DE,th,Thüringen,31,21,25
+2027,4,DE,th,Thüringen,30,22,26
+2027,5,DE,th,Thüringen,31,19,23
+2027,6,DE,th,Thüringen,30,22,26
+2027,7,DE,th,Thüringen,31,22,27
+2027,8,DE,th,Thüringen,31,22,26
+2027,9,DE,th,Thüringen,30,21,25
+2027,10,DE,th,Thüringen,31,21,26
+2027,11,DE,th,Thüringen,30,22,26
+2027,12,DE,th,Thüringen,31,23,26
+2026,1,DE,thc,Thüringen (municipalities with Fronleichnam),31,21,26
+2026,2,DE,thc,Thüringen (municipalities with Fronleichnam),28,20,24
+2026,3,DE,thc,Thüringen (municipalities with Fronleichnam),31,22,26
+2026,4,DE,thc,Thüringen (municipalities with Fronleichnam),30,20,24
+2026,5,DE,thc,Thüringen (municipalities with Fronleichnam),31,18,23
+2026,6,DE,thc,Thüringen (municipalities with Fronleichnam),30,21,25
+2026,7,DE,thc,Thüringen (municipalities with Fronleichnam),31,23,27
+2026,8,DE,thc,Thüringen (municipalities with Fronleichnam),31,21,26
+2026,9,DE,thc,Thüringen (municipalities with Fronleichnam),30,22,26
+2026,10,DE,thc,Thüringen (municipalities with Fronleichnam),31,22,25
+2026,11,DE,thc,Thüringen (municipalities with Fronleichnam),30,21,25
+2026,12,DE,thc,Thüringen (municipalities with Fronleichnam),31,22,25
+2027,1,DE,thc,Thüringen (municipalities with Fronleichnam),31,20,25
+2027,2,DE,thc,Thüringen (municipalities with Fronleichnam),28,20,24
+2027,3,DE,thc,Thüringen (municipalities with Fronleichnam),31,21,25
+2027,4,DE,thc,Thüringen (municipalities with Fronleichnam),30,22,26
+2027,5,DE,thc,Thüringen (municipalities with Fronleichnam),31,18,22
+2027,6,DE,thc,Thüringen (municipalities with Fronleichnam),30,22,26
+2027,7,DE,thc,Thüringen (municipalities with Fronleichnam),31,22,27
+2027,8,DE,thc,Thüringen (municipalities with Fronleichnam),31,22,26
+2027,9,DE,thc,Thüringen (municipalities with Fronleichnam),30,21,25
+2027,10,DE,thc,Thüringen (municipalities with Fronleichnam),31,21,26
+2027,11,DE,thc,Thüringen (municipalities with Fronleichnam),30,22,26
+2027,12,DE,thc,Thüringen (municipalities with Fronleichnam),31,23,26
+2026,1,FR,fr,France métropolitaine,31,21,26
+2026,2,FR,fr,France métropolitaine,28,20,24
+2026,3,FR,fr,France métropolitaine,31,22,26
+2026,4,FR,fr,France métropolitaine,30,21,25
+2026,5,FR,fr,France métropolitaine,31,17,22
+2026,6,FR,fr,France métropolitaine,30,22,26
+2026,7,FR,fr,France métropolitaine,31,22,26
+2026,8,FR,fr,France métropolitaine,31,21,25
+2026,9,FR,fr,France métropolitaine,30,22,26
+2026,10,FR,fr,France métropolitaine,31,22,27
+2026,11,FR,fr,France métropolitaine,30,20,24
+2026,12,FR,fr,France métropolitaine,31,22,26
+2027,1,FR,fr,France métropolitaine,31,20,25
+2027,2,FR,fr,France métropolitaine,28,20,24
+2027,3,FR,fr,France métropolitaine,31,22,26
+2027,4,FR,fr,France métropolitaine,30,22,26
+2027,5,FR,fr,France métropolitaine,31,19,22
+2027,6,FR,fr,France métropolitaine,30,22,26
+2027,7,FR,fr,France métropolitaine,31,21,26
+2027,8,FR,fr,France métropolitaine,31,22,26
+2027,9,FR,fr,France métropolitaine,30,22,26
+2027,10,FR,fr,France métropolitaine,31,21,26
+2027,11,FR,fr,France métropolitaine,30,20,24
+2027,12,FR,fr,France métropolitaine,31,23,26
+2026,1,FR,als,Alsace-Moselle (with Vendredi saint),31,21,26
+2026,2,FR,als,Alsace-Moselle (with Vendredi saint),28,20,24
+2026,3,FR,als,Alsace-Moselle (with Vendredi saint),31,22,26
+2026,4,FR,als,Alsace-Moselle (with Vendredi saint),30,20,24
+2026,5,FR,als,Alsace-Moselle (with Vendredi saint),31,17,22
+2026,6,FR,als,Alsace-Moselle (with Vendredi saint),30,22,26
+2026,7,FR,als,Alsace-Moselle (with Vendredi saint),31,22,26
+2026,8,FR,als,Alsace-Moselle (with Vendredi saint),31,21,25
+2026,9,FR,als,Alsace-Moselle (with Vendredi saint),30,22,26
+2026,10,FR,als,Alsace-Moselle (with Vendredi saint),31,22,27
+2026,11,FR,als,Alsace-Moselle (with Vendredi saint),30,20,24
+2026,12,FR,als,Alsace-Moselle (with Vendredi saint),31,22,25
+2027,1,FR,als,Alsace-Moselle (with Vendredi saint),31,20,25
+2027,2,FR,als,Alsace-Moselle (with Vendredi saint),28,20,24
+2027,3,FR,als,Alsace-Moselle (with Vendredi saint),31,21,25
+2027,4,FR,als,Alsace-Moselle (with Vendredi saint),30,22,26
+2027,5,FR,als,Alsace-Moselle (with Vendredi saint),31,19,22
+2027,6,FR,als,Alsace-Moselle (with Vendredi saint),30,22,26
+2027,7,FR,als,Alsace-Moselle (with Vendredi saint),31,21,26
+2027,8,FR,als,Alsace-Moselle (with Vendredi saint),31,22,26
+2027,9,FR,als,Alsace-Moselle (with Vendredi saint),30,22,26
+2027,10,FR,als,Alsace-Moselle (with Vendredi saint),31,21,26
+2027,11,FR,als,Alsace-Moselle (with Vendredi saint),30,20,24
+2027,12,FR,als,Alsace-Moselle (with Vendredi saint),31,23,26
+2026,1,FR,als0,Alsace-Moselle (without Vendredi saint),31,21,26
+2026,2,FR,als0,Alsace-Moselle (without Vendredi saint),28,20,24
+2026,3,FR,als0,Alsace-Moselle (without Vendredi saint),31,22,26
+2026,4,FR,als0,Alsace-Moselle (without Vendredi saint),30,21,25
+2026,5,FR,als0,Alsace-Moselle (without Vendredi saint),31,17,22
+2026,6,FR,als0,Alsace-Moselle (without Vendredi saint),30,22,26
+2026,7,FR,als0,Alsace-Moselle (without Vendredi saint),31,22,26
+2026,8,FR,als0,Alsace-Moselle (without Vendredi saint),31,21,25
+2026,9,FR,als0,Alsace-Moselle (without Vendredi saint),30,22,26
+2026,10,FR,als0,Alsace-Moselle (without Vendredi saint),31,22,27
+2026,11,FR,als0,Alsace-Moselle (without Vendredi saint),30,20,24
+2026,12,FR,als0,Alsace-Moselle (without Vendredi saint),31,22,25
+2027,1,FR,als0,Alsace-Moselle (without Vendredi saint),31,20,25
+2027,2,FR,als0,Alsace-Moselle (without Vendredi saint),28,20,24
+2027,3,FR,als0,Alsace-Moselle (without Vendredi saint),31,22,26
+2027,4,FR,als0,Alsace-Moselle (without Vendredi saint),30,22,26
+2027,5,FR,als0,Alsace-Moselle (without Vendredi saint),31,19,22
+2027,6,FR,als0,Alsace-Moselle (without Vendredi saint),30,22,26
+2027,7,FR,als0,Alsace-Moselle (without Vendredi saint),31,21,26
+2027,8,FR,als0,Alsace-Moselle (without Vendredi saint),31,22,26
+2027,9,FR,als0,Alsace-Moselle (without Vendredi saint),30,22,26
+2027,10,FR,als0,Alsace-Moselle (without Vendredi saint),31,21,26
+2027,11,FR,als0,Alsace-Moselle (without Vendredi saint),30,20,24
+2027,12,FR,als0,Alsace-Moselle (without Vendredi saint),31,23,26
+2026,1,FR,guadeloupe,Guadeloupe,31,21,26
+2026,2,FR,guadeloupe,Guadeloupe,28,20,24
+2026,3,FR,guadeloupe,Guadeloupe,31,22,26
+2026,4,FR,guadeloupe,Guadeloupe,30,21,25
+2026,5,FR,guadeloupe,Guadeloupe,31,16,21
+2026,6,FR,guadeloupe,Guadeloupe,30,22,26
+2026,7,FR,guadeloupe,Guadeloupe,31,22,26
+2026,8,FR,guadeloupe,Guadeloupe,31,21,25
+2026,9,FR,guadeloupe,Guadeloupe,30,22,26
+2026,10,FR,guadeloupe,Guadeloupe,31,22,27
+2026,11,FR,guadeloupe,Guadeloupe,30,20,24
+2026,12,FR,guadeloupe,Guadeloupe,31,22,26
+2027,1,FR,guadeloupe,Guadeloupe,31,20,25
+2027,2,FR,guadeloupe,Guadeloupe,28,20,24
+2027,3,FR,guadeloupe,Guadeloupe,31,22,26
+2027,4,FR,guadeloupe,Guadeloupe,30,22,26
+2027,5,FR,guadeloupe,Guadeloupe,31,18,21
+2027,6,FR,guadeloupe,Guadeloupe,30,22,26
+2027,7,FR,guadeloupe,Guadeloupe,31,21,26
+2027,8,FR,guadeloupe,Guadeloupe,31,22,26
+2027,9,FR,guadeloupe,Guadeloupe,30,22,26
+2027,10,FR,guadeloupe,Guadeloupe,31,21,26
+2027,11,FR,guadeloupe,Guadeloupe,30,20,24
+2027,12,FR,guadeloupe,Guadeloupe,31,23,26
+2026,1,FR,martinique,Martinique,31,21,26
+2026,2,FR,martinique,Martinique,28,20,24
+2026,3,FR,martinique,Martinique,31,22,26
+2026,4,FR,martinique,Martinique,30,21,25
+2026,5,FR,martinique,Martinique,31,16,21
+2026,6,FR,martinique,Martinique,30,22,26
+2026,7,FR,martinique,Martinique,31,22,26
+2026,8,FR,martinique,Martinique,31,21,25
+2026,9,FR,martinique,Martinique,30,22,26
+2026,10,FR,martinique,Martinique,31,22,27
+2026,11,FR,martinique,Martinique,30,20,24
+2026,12,FR,martinique,Martinique,31,22,26
+2027,1,FR,martinique,Martinique,31,20,25
+2027,2,FR,martinique,Martinique,28,20,24
+2027,3,FR,martinique,Martinique,31,22,26
+2027,4,FR,martinique,Martinique,30,22,26
+2027,5,FR,martinique,Martinique,31,19,21
+2027,6,FR,martinique,Martinique,30,22,26
+2027,7,FR,martinique,Martinique,31,21,26
+2027,8,FR,martinique,Martinique,31,22,26
+2027,9,FR,martinique,Martinique,30,22,26
+2027,10,FR,martinique,Martinique,31,21,26
+2027,11,FR,martinique,Martinique,30,20,24
+2027,12,FR,martinique,Martinique,31,23,26
+2026,1,FR,guyane,Guyane,31,21,26
+2026,2,FR,guyane,Guyane,28,20,24
+2026,3,FR,guyane,Guyane,31,22,26
+2026,4,FR,guyane,Guyane,30,21,25
+2026,5,FR,guyane,Guyane,31,17,22
+2026,6,FR,guyane,Guyane,30,21,25
+2026,7,FR,guyane,Guyane,31,22,26
+2026,8,FR,guyane,Guyane,31,21,25
+2026,9,FR,guyane,Guyane,30,22,26
+2026,10,FR,guyane,Guyane,31,22,27
+2026,11,FR,guyane,Guyane,30,20,24
+2026,12,FR,guyane,Guyane,31,22,26
+2027,1,FR,guyane,Guyane,31,20,25
+2027,2,FR,guyane,Guyane,28,20,24
+2027,3,FR,guyane,Guyane,31,22,26
+2027,4,FR,guyane,Guyane,30,22,26
+2027,5,FR,guyane,Guyane,31,19,22
+2027,6,FR,guyane,Guyane,30,21,25
+2027,7,FR,guyane,Guyane,31,21,26
+2027,8,FR,guyane,Guyane,31,22,26
+2027,9,FR,guyane,Guyane,30,22,26
+2027,10,FR,guyane,Guyane,31,21,26
+2027,11,FR,guyane,Guyane,30,20,24
+2027,12,FR,guyane,Guyane,31,23,26
+2026,1,FR,la-reunion,La Réunion,31,21,26
+2026,2,FR,la-reunion,La Réunion,28,20,24
+2026,3,FR,la-reunion,La Réunion,31,22,26
+2026,4,FR,la-reunion,La Réunion,30,21,25
+2026,5,FR,la-reunion,La Réunion,31,17,22
+2026,6,FR,la-reunion,La Réunion,30,22,26
+2026,7,FR,la-reunion,La Réunion,31,22,26
+2026,8,FR,la-reunion,La Réunion,31,21,25
+2026,9,FR,la-reunion,La Réunion,30,22,26
+2026,10,FR,la-reunion,La Réunion,31,22,27
+2026,11,FR,la-reunion,La Réunion,30,20,24
+2026,12,FR,la-reunion,La Réunion,31,22,26
+2027,1,FR,la-reunion,La Réunion,31,20,25
+2027,2,FR,la-reunion,La Réunion,28,20,24
+2027,3,FR,la-reunion,La Réunion,31,22,26
+2027,4,FR,la-reunion,La Réunion,30,22,26
+2027,5,FR,la-reunion,La Réunion,31,19,22
+2027,6,FR,la-reunion,La Réunion,30,22,26
+2027,7,FR,la-reunion,La Réunion,31,21,26
+2027,8,FR,la-reunion,La Réunion,31,22,26
+2027,9,FR,la-reunion,La Réunion,30,22,26
+2027,10,FR,la-reunion,La Réunion,31,21,26
+2027,11,FR,la-reunion,La Réunion,30,20,24
+2027,12,FR,la-reunion,La Réunion,31,22,25
+2026,1,FR,mayotte,Mayotte,31,21,26
+2026,2,FR,mayotte,Mayotte,28,20,24
+2026,3,FR,mayotte,Mayotte,31,22,26
+2026,4,FR,mayotte,Mayotte,30,20,24
+2026,5,FR,mayotte,Mayotte,31,17,22
+2026,6,FR,mayotte,Mayotte,30,22,26
+2026,7,FR,mayotte,Mayotte,31,22,26
+2026,8,FR,mayotte,Mayotte,31,21,25
+2026,9,FR,mayotte,Mayotte,30,22,26
+2026,10,FR,mayotte,Mayotte,31,22,27
+2026,11,FR,mayotte,Mayotte,30,20,24
+2026,12,FR,mayotte,Mayotte,31,22,26
+2027,1,FR,mayotte,Mayotte,31,20,25
+2027,2,FR,mayotte,Mayotte,28,20,24
+2027,3,FR,mayotte,Mayotte,31,22,26
+2027,4,FR,mayotte,Mayotte,30,21,25
+2027,5,FR,mayotte,Mayotte,31,19,22
+2027,6,FR,mayotte,Mayotte,30,22,26
+2027,7,FR,mayotte,Mayotte,31,21,26
+2027,8,FR,mayotte,Mayotte,31,22,26
+2027,9,FR,mayotte,Mayotte,30,22,26
+2027,10,FR,mayotte,Mayotte,31,21,26
+2027,11,FR,mayotte,Mayotte,30,20,24
+2027,12,FR,mayotte,Mayotte,31,23,26
